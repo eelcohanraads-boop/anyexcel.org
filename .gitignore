@@ -1,0 +1,8 @@
+.DS_Store
+~$*.xlsx
+.env
+.env.*
+node_modules/
+.venv/
+__pycache__/
+.claude/settings.local.json
