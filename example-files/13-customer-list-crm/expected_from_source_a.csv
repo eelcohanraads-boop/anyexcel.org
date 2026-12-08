@@ -1,0 +1,501 @@
+external_id,company,first_name,last_name,email,phone,street,house_number,postcode,city,country_code,newsletter,customer_since,segment
+C-00001,Cordor Catering,Lena,Thijssen,lena.thijssen@cordor-catering.example,+31385550139,Lindenlaan,71,2695 EK,Utrecht,NL,true,2018-04-05,Retail
+C-00002,Norling Print Shop,Mila,Schulz,mila.schulz@norling-print-shop.example,+31305550100,Molenweg,27b,7128 MS,Zwolle,NL,false,2023-12-09,Hospitality
+C-00003,Belstra Hotel,Olga,Dekker,olga.dekker@belstra-hotel.example,+31205550158,Molenweg,15,2229 VN,Amersfoort,NL,false,2017-10-07,Public sector
+C-00004,Wesling Bookshop,Niels,Peeters,niels.peeters@wesling-bookshop.example,+31385550161,Nieuwstraat,120,5282 GX,Zwolle,NL,true,2022-06-01,Hospitality
+C-00005,Pelwick Print Shop,Felix,Oosterhuis,felix.oosterhuis@pelwick-print-shop.example,+31385550145,Lindenlaan,176a,4988 TT,Breda,NL,false,2019-12-16,Wholesale
+C-00006,Marven Catering,Karin,van Dam,karin.vandam@marven-catering.example,+31385550103,Lindenlaan,112,1948 BL,Deventer,NL,true,2020-07-02,Hospitality
+C-00007,Tarwick Fitness,Mila,Eriksen,mila.eriksen@tarwick-fitness.example,+31765550169,Molenweg,43a,5233 ML,Arnhem,NL,true,2019-10-21,Public sector
+C-00008,Cordor Dental Practice,Nora,Eriksen,nora.eriksen@cordor-dental-practice.example,+493415550102,Hauptstraße,164,34784,Kassel,DE,false,2019-03-25,Public sector
+C-00009,Dalling Garden Centre,Emil,Brandt,emil.brandt@dalling-garden-centre.example,+31385550189,Industrieweg,26a,2163 ZZ,Amersfoort,NL,true,2017-07-20,Hospitality
+C-00010,Ostmar Fitness,Victor,van der Linden,victor.vanderlinden@ostmar-fitness.example,+31385550106,Nieuwstraat,2a,7757 JZ,Utrecht,NL,false,2024-08-08,Public sector
+C-00011,Garling Hotel,Karin,Oosterhuis,karin.oosterhuis@garling-hotel.example,+3295550146,Nieuwpoortlaan,80a,6968,Leuven,BE,true,2023-07-04,Retail
+C-00012,Ostven Print Shop,Mila,Kramer,mila.kramer@ostven-print-shop.example,+49305550117,Gartenweg,129a,04373,Leipzig,DE,false,2021-10-05,Public sector
+C-00013,Weswick Fitness,Sophie,Eriksen,sophie.eriksen@weswick-fitness.example,+31765550108,Havenkade,119,5417 PX,Utrecht,NL,false,2016-09-17,Public sector
+C-00014,Norstra Bakery,Sven,Dekker,sven.dekker@norstra-bakery.example,+31765550194,Kerkstraat,129,8453 NN,Utrecht,NL,true,2023-06-15,Public sector
+C-00015,Ostling Bookshop,Mila,Ivens,mila.ivens@ostling-bookshop.example,+31205550174,Molenweg,55a,7350 MR,Utrecht,NL,false,2023-03-11,Wholesale
+C-00016,Tarkamp Florist,Eva,Hofman,eva.hofman@tarkamp-florist.example,+32165550129,Stationsstraat,164,8820,Hasselt,BE,false,2022-07-21,Public sector
+C-00017,Pelhof Dental Practice,Timo,Hofman,timo.hofman@pelhof-dental-practice.example,+31765550185,Dorpsstraat,59,7824 XX,Leiden,NL,true,2015-05-27,Wholesale
+C-00018,Solberg Print Shop,Anna,Oosterhuis,anna.oosterhuis@solberg-print-shop.example,+3295550156,Brugstraat,147a,8038,Mechelen,BE,false,2023-04-02,Retail
+C-00019,Kelstra Hotel,Lukas,Aalbers,lukas.aalbers@kelstra-hotel.example,+31205550180,Molenweg,176,8419 RD,Leiden,NL,true,2024-03-10,Hospitality
+C-00020,Valmont Pharmacy,Carla,Kramer,carla.kramer@valmont-pharmacy.example,+31205550179,Kerkstraat,22a,1933 CB,Arnhem,NL,false,2020-07-09,Hospitality
+C-00021,Solven Hotel,Jonas,Brandt,jonas.brandt@solven-hotel.example,+3295550143,Stationsstraat,127,1687,Gent,BE,true,2016-03-16,Public sector
+C-00022,Oststra Dental Practice,Victor,Zijlstra,victor.zijlstra@oststra-dental-practice.example,+3225550107,Veldstraat,8b,6889,Leuven,BE,true,2015-04-07,Wholesale
+C-00023,Corling Bakery,Jan,Lindqvist,jan.lindqvist@corling-bakery.example,+31305550142,Molenweg,75,8587 SV,Leiden,NL,true,2016-09-08,Public sector
+C-00024,Zankamp Dental Practice,Iris,Smits,iris.smits@zankamp-dental-practice.example,+31205550176,Parkweg,53,7941 RB,Leiden,NL,true,2022-12-12,Public sector
+C-00025,Rindor Bookshop,Mila,Schulz,mila.schulz@rindor-bookshop.example,+31305550107,Industrieweg,6,6973 JS,Deventer,NL,true,2018-02-05,Hospitality
+C-00026,Halmont Garden Centre,Carla,Hartmann,carla.hartmann@halmont-garden-centre.example,+32165550197,Stationsstraat,9b,3615,Hasselt,BE,true,2021-10-21,Public sector
+C-00027,Lomhof Bakery,Sven,Groen,sven.groen@lomhof-bakery.example,+49405550102,Bahnhofstraße,78,01039,Dresden,DE,false,2017-04-22,Hospitality
+C-00028,Norven Cycles,Emil,Ivens,emil.ivens@norven-cycles.example,+493415550107,Bahnhofstraße,132,34527,Kassel,DE,false,2019-03-19,Wholesale
+C-00029,Weswick Dental Practice,Ute,Claes,ute.claes@weswick-dental-practice.example,+31305550128,Nieuwstraat,123,9908 BZ,Arnhem,NL,false,2017-02-18,Retail
+C-00030,Valkamp Fitness,Lukas,Smits,lukas.smits@valkamp-fitness.example,+31205550196,Kerkstraat,173,6389 KP,Deventer,NL,false,2018-05-04,Retail
+C-00031,Halstra Hotel,Jan,Dekker,jan.dekker@halstra-hotel.example,+31205550168,Industrieweg,166,8348 KR,Amersfoort,NL,true,2021-10-13,Wholesale
+C-00032,Norberg Cycles,Daan,Oosterhuis,daan.oosterhuis@norberg-cycles.example,+31765550178,Lindenlaan,137,9492 GB,Leiden,NL,false,2019-10-17,Wholesale
+C-00033,Solwick Florist,Jonas,Hofman,jonas.hofman@solwick-florist.example,+493415550177,Hauptstraße,161a,28856,Bremen,DE,false,2018-10-15,Hospitality
+C-00034,Norberg Florist,Iris,Thijssen,iris.thijssen@norberg-florist.example,+493415550109,Gartenweg,82b,28891,Bremen,DE,true,2019-09-24,Public sector
+C-00035,Kelhof Pharmacy,Iris,Eriksen,iris.eriksen@kelhof-pharmacy.example,+31305550178,Nieuwstraat,172,5068 BT,Arnhem,NL,true,2021-10-23,Public sector
+C-00036,Kelhof Fitness,Anna,Lindqvist,anna.lindqvist@kelhof-fitness.example,+49405550165,Hauptstraße,12,28054,Bremen,DE,false,2017-09-22,Retail
+C-00037,Belhof Catering,Carla,Maes,carla.maes@belhof-catering.example,+31305550139,Kerkstraat,93b,2430 PA,Amersfoort,NL,true,2021-05-21,Wholesale
+C-00038,Cormar Hotel,Felix,Eriksen,felix.eriksen@cormar-hotel.example,+31305550165,Nieuwstraat,16b,4559 LN,Amersfoort,NL,true,2020-08-10,Retail
+C-00039,Valmar Bakery,Rosa,de Boer,rosa.deboer@valmar-bakery.example,+3295550122,Nieuwpoortlaan,159,1325,Gent,BE,false,2015-03-02,Public sector
+C-00040,Kelven Bakery,Pieter,Thijssen,pieter.thijssen@kelven-bakery.example,+31205550115,Havenkade,26b,4726 XG,Arnhem,NL,false,2022-05-06,Wholesale
+C-00041,Corven Print Shop,Lars,Claes,lars.claes@corven-print-shop.example,+31305550117,Industrieweg,95,1337 MP,Deventer,NL,true,2016-12-19,Wholesale
+C-00042,Ostling Cycles,Lars,Fischer,lars.fischer@ostling-cycles.example,+31305550124,Kerkstraat,157b,5401 XT,Zwolle,NL,true,2024-09-12,Public sector
+C-00043,Garberg Bookshop,Marie,Neumann,marie.neumann@garberg-bookshop.example,+31385550192,Dorpsstraat,30,5341 DJ,Zwolle,NL,true,2015-03-23,Hospitality
+C-00044,Halmar Catering,Emil,van der Linden,emil.vanderlinden@halmar-catering.example,+31385550159,Parkweg,142,6349 CL,Amersfoort,NL,true,2016-10-28,Public sector
+C-00045,Belmont Florist,Nora,Thijssen,nora.thijssen@belmont-florist.example,+31385550103,Molenweg,122,6139 JA,Amersfoort,NL,true,2022-01-22,Retail
+C-00046,Halkamp Bookshop,Felix,Oosterhuis,felix.oosterhuis@halkamp-bookshop.example,+49305550151,Lindenallee,143,04714,Leipzig,DE,true,2017-07-25,Hospitality
+C-00047,Wesven Bakery,Daan,Jansen,daan.jansen@wesven-bakery.example,+32165550198,Stationsstraat,139a,7527,Hasselt,BE,false,2023-09-10,Retail
+C-00048,Dalwick Pharmacy,Rosa,Dekker,rosa.dekker@dalwick-pharmacy.example,+31765550146,Parkweg,174,9088 JP,Deventer,NL,true,2022-01-13,Hospitality
+C-00049,Fenmar Catering,Jan,Wagner,jan.wagner@fenmar-catering.example,+31385550131,Kerkstraat,162,9232 KB,Arnhem,NL,false,2021-09-04,Wholesale
+C-00050,Fenwick Bookshop,Victor,Wagner,victor.wagner@fenwick-bookshop.example,+49305550143,Bahnhofstraße,11,99234,Erfurt,DE,false,2024-05-04,Wholesale
+C-00051,Lomling Bookshop,Pieter,Hofman,pieter.hofman@lomling-bookshop.example,+31205550133,Molenweg,132,1573 MB,Breda,NL,true,2022-12-16,Wholesale
+C-00052,Pelven Print Shop,Emil,Schulz,emil.schulz@pelven-print-shop.example,+31205550162,Nieuwstraat,31b,9472 JS,Breda,NL,false,2024-11-19,Hospitality
+C-00053,Osthof Bakery,Finn,Richter,finn.richter@osthof-bakery.example,+3295550174,Nieuwpoortlaan,12b,4690,Hasselt,BE,false,2023-08-02,Public sector
+C-00054,Garkamp Pharmacy,Yara,Brandt,yara.brandt@garkamp-pharmacy.example,+31205550109,Molenweg,95,3970 TD,Leiden,NL,true,2016-02-26,Wholesale
+C-00055,Corkamp Cycles,Lukas,Thijssen,lukas.thijssen@corkamp-cycles.example,+31205550158,Lindenlaan,43a,4520 BR,Deventer,NL,true,2022-12-16,Wholesale
+C-00056,Valmont Cycles,Greta,Keller,greta.keller@valmont-cycles.example,+31305550170,Nieuwstraat,127,3896 HN,Amersfoort,NL,false,2019-03-08,Hospitality
+C-00057,Fenhof Fitness,Lena,Aalbers,lena.aalbers@fenhof-fitness.example,+493415550114,Hauptstraße,162,01480,Dresden,DE,false,2017-09-22,Public sector
+C-00058,Mardor Print Shop,Greta,Keller,greta.keller@mardor-print-shop.example,+493515550197,Mühlenweg,135,28218,Bremen,DE,true,2024-02-12,Retail
+C-00059,Mardor Catering,Jonas,Dekker,jonas.dekker@mardor-catering.example,+31205550184,Dorpsstraat,20a,6333 ZB,Breda,NL,true,2022-12-27,Wholesale
+C-00060,Wesven Pharmacy,Anna,Hofman,anna.hofman@wesven-pharmacy.example,+31385550120,Havenkade,74b,6920 SL,Breda,NL,false,2017-08-21,Hospitality
+C-00061,Kelwick Pharmacy,Jonas,Jansen,jonas.jansen@kelwick-pharmacy.example,+31205550199,Nieuwstraat,119b,1310 KX,Amersfoort,NL,false,2022-10-28,Public sector
+C-00062,Fenstra Cycles,Victor,Zijlstra,victor.zijlstra@fenstra-cycles.example,+31205550131,Havenkade,158b,5311 LD,Breda,NL,false,2020-05-13,Wholesale
+C-00063,Halmar Print Shop,Iris,Jansen,iris.jansen@halmar-print-shop.example,+493515550115,Gartenweg,102,99468,Erfurt,DE,true,2024-09-11,Retail
+C-00064,Zankamp Garden Centre,Hugo,Zijlstra,hugo.zijlstra@zankamp-garden-centre.example,+49405550105,Hauptstraße,76b,28121,Bremen,DE,true,2017-09-20,Wholesale
+C-00065,Osthof Print Shop,Anna,Fischer,anna.fischer@osthof-print-shop.example,+31385550141,Lindenlaan,12,2425 PG,Zwolle,NL,false,2020-05-27,Hospitality
+C-00066,Rinmar Print Shop,Iris,Jansen,iris.jansen@rinmar-print-shop.example,+32165550101,Brugstraat,12,2811,Gent,BE,true,2019-04-03,Retail
+C-00067,Marven Cycles,Tessa,Jansen,tessa.jansen@marven-cycles.example,+31385550132,Molenweg,77,7409 HR,Breda,NL,false,2019-07-14,Retail
+C-00068,Dalmar Catering,Karin,Lindqvist,karin.lindqvist@dalmar-catering.example,+31305550183,Lindenlaan,113,8717 ZE,Leiden,NL,false,2019-08-11,Wholesale
+C-00069,Garkamp Garden Centre,Sophie,Maes,sophie.maes@garkamp-garden-centre.example,+31385550154,Dorpsstraat,31a,2446 TA,Zwolle,NL,true,2018-11-02,Retail
+C-00070,Halwick Florist,Mila,Richter,mila.richter@halwick-florist.example,+31385550158,Industrieweg,177,5280 PD,Deventer,NL,false,2018-08-28,Retail
+C-00071,Marven Florist,Hanna,Richter,hanna.richter@marven-florist.example,+493415550108,Lindenallee,75b,34200,Kassel,DE,false,2017-01-26,Public sector
+C-00072,Weskamp Pharmacy,Olga,Claes,olga.claes@weskamp-pharmacy.example,+493515550139,Schulstraße,166,28853,Bremen,DE,true,2017-05-11,Retail
+C-00073,Halling Print Shop,Lars,Fischer,lars.fischer@halling-print-shop.example,+31305550106,Molenweg,173b,6064 BJ,Amersfoort,NL,true,2015-05-20,Hospitality
+C-00074,Kelmont Catering,Felix,Hofman,felix.hofman@kelmont-catering.example,+32165550170,Stationsstraat,61,1497,Hasselt,BE,false,2018-05-16,Wholesale
+C-00075,Oststra Bakery,Lukas,Ulrich,lukas.ulrich@oststra-bakery.example,+32165550115,Nieuwpoortlaan,66,9400,Mechelen,BE,true,2018-04-27,Public sector
+C-00076,Norstra Florist,Eva,Schulz,eva.schulz@norstra-florist.example,+3225550118,Nieuwpoortlaan,76b,3250,Hasselt,BE,true,2023-12-10,Hospitality
+C-00077,Rinberg Dental Practice,Pieter,Smits,pieter.smits@rinberg-dental-practice.example,+31385550187,Industrieweg,91a,1410 GG,Breda,NL,true,2021-12-14,Wholesale
+C-00078,Marhof Bookshop,Victor,Kramer,victor.kramer@marhof-bookshop.example,+493415550174,Bergstraße,81,99828,Erfurt,DE,false,2015-05-12,Public sector
+C-00079,Belhof Bookshop,Hanna,Claes,hanna.claes@belhof-bookshop.example,+31385550141,Havenkade,79,9952 CG,Arnhem,NL,true,2020-09-10,Retail
+C-00080,Belmont Catering,Sven,van der Linden,sven.vanderlinden@belmont-catering.example,+31385550169,Nieuwstraat,163,2430 ND,Deventer,NL,true,2018-07-16,Hospitality
+C-00081,Solmont Opticians,Rosa,Ivens,rosa.ivens@solmont-opticians.example,+32165550182,Nieuwpoortlaan,159,1265,Gent,BE,true,2022-04-03,Retail
+C-00082,Kelmont Fitness,Eva,Lindqvist,eva.lindqvist@kelmont-fitness.example,+31765550124,Dorpsstraat,178a,8896 DA,Zwolle,NL,true,2024-08-10,Hospitality
+C-00083,Tarling Garden Centre,Jan,Schulz,jan.schulz@tarling-garden-centre.example,+3295550178,Veldstraat,73,5943,Mechelen,BE,false,2021-05-17,Public sector
+C-00084,Solmont Bakery,Victor,Groen,victor.groen@solmont-bakery.example,+31205550197,Lindenlaan,171,8979 NB,Deventer,NL,false,2020-05-21,Wholesale
+C-00085,Kelmar Dental Practice,Ute,Neumann,ute.neumann@kelmar-dental-practice.example,+31205550186,Lindenlaan,114,8897 EX,Zwolle,NL,false,2023-01-03,Hospitality
+C-00086,Pelmont Fitness,Lukas,Brandt,lukas.brandt@pelmont-fitness.example,+49305550116,Schulstraße,167,04795,Leipzig,DE,true,2022-06-18,Wholesale
+C-00087,Lommar Dental Practice,Tessa,Brandt,tessa.brandt@lommar-dental-practice.example,+31385550165,Dorpsstraat,121a,7259 CL,Amersfoort,NL,true,2023-08-15,Hospitality
+C-00088,Rinkamp Opticians,Rosa,de Boer,rosa.deboer@rinkamp-opticians.example,+31205550147,Lindenlaan,51,2125 RB,Leiden,NL,false,2018-02-08,Wholesale
+C-00089,Zanstra Opticians,Hanna,Fischer,hanna.fischer@zanstra-opticians.example,+31205550130,Kerkstraat,119,6409 ZC,Amersfoort,NL,true,2020-07-26,Wholesale
+C-00090,Solven Florist,Marie,Richter,marie.richter@solven-florist.example,+31205550171,Havenkade,108,8590 RC,Zwolle,NL,true,2022-07-18,Wholesale
+C-00091,Valberg Cycles,Oskar,Peeters,oskar.peeters@valberg-cycles.example,+493515550143,Lindenallee,150,34308,Kassel,DE,true,2020-01-18,Wholesale
+C-00092,Valven Dental Practice,Victor,Peeters,victor.peeters@valven-dental-practice.example,+31305550196,Molenweg,54,2739 ZS,Utrecht,NL,true,2021-08-18,Hospitality
+C-00093,Pelven Cycles,Marie,Hofman,marie.hofman@pelven-cycles.example,+3225550196,Stationsstraat,11,1868,Gent,BE,true,2016-01-04,Wholesale
+C-00094,Valdor Bakery,Daan,Fischer,daan.fischer@valdor-bakery.example,+31305550177,Molenweg,96b,7393 XE,Zwolle,NL,false,2021-08-07,Wholesale
+C-00095,Zanstra Garden Centre,Finn,Schulz,finn.schulz@zanstra-garden-centre.example,+31305550192,Molenweg,30a,2821 LK,Utrecht,NL,false,2023-09-05,Retail
+C-00096,Marstra Garden Centre,Olga,Dekker,olga.dekker@marstra-garden-centre.example,+31385550118,Kerkstraat,10a,3213 SZ,Deventer,NL,false,2021-01-27,Hospitality
+C-00097,Valwick Hotel,Timo,Hofman,timo.hofman@valwick-hotel.example,+3295550189,Kerkplein,68,2455,Hasselt,BE,true,2015-06-26,Retail
+C-00098,Marven Bakery,Oskar,van der Linden,oskar.vanderlinden@marven-bakery.example,+31205550134,Parkweg,20,3556 MT,Arnhem,NL,false,2020-09-01,Public sector
+C-00099,Halberg Fitness,Jonas,Keller,jonas.keller@halberg-fitness.example,+493415550117,Bahnhofstraße,78,28668,Bremen,DE,true,2023-04-22,Wholesale
+C-00100,Kelmont Bookshop,Felix,Kramer,felix.kramer@kelmont-bookshop.example,+31765550130,Dorpsstraat,93,9906 EX,Deventer,NL,true,2022-04-05,Hospitality
+C-00101,Marmar Bookshop,Lena,Keller,lena.keller@marmar-bookshop.example,+31205550127,Kerkstraat,158,6214 BE,Utrecht,NL,true,2022-02-27,Public sector
+C-00102,Wesberg Catering,Daan,Ivens,daan.ivens@wesberg-catering.example,+31205550182,Molenweg,81a,9673 TD,Breda,NL,true,2019-01-27,Public sector
+C-00103,Kelwick Opticians,Lars,Ulrich,lars.ulrich@kelwick-opticians.example,+31385550143,Lindenlaan,41,5017 NN,Breda,NL,true,2020-01-13,Public sector
+C-00104,Wesmont Bakery,Bram,Peeters,bram.peeters@wesmont-bakery.example,+31205550102,Dorpsstraat,43,6523 RA,Breda,NL,false,2024-12-20,Public sector
+C-00105,Kelven Bookshop,Olga,de Boer,olga.deboer@kelven-bookshop.example,+31205550195,Dorpsstraat,90a,9942 MG,Breda,NL,true,2021-04-23,Hospitality
+C-00106,Norkamp Pharmacy,Niels,Neumann,niels.neumann@norkamp-pharmacy.example,+49305550139,Lindenallee,161,34606,Kassel,DE,true,2018-12-13,Wholesale
+C-00107,Wesstra Florist,Hugo,van der Linden,hugo.vanderlinden@wesstra-florist.example,+3295550189,Nieuwpoortlaan,39,5705,Mechelen,BE,true,2017-12-02,Public sector
+C-00108,Weshof Hotel,Sophie,Kramer,sophie.kramer@weshof-hotel.example,+31765550163,Kerkstraat,28,1773 SC,Arnhem,NL,true,2019-06-13,Public sector
+C-00109,Norling Opticians,Lotte,Aalbers,lotte.aalbers@norling-opticians.example,+49405550171,Hauptstraße,37,04611,Leipzig,DE,true,2022-06-18,Retail
+C-00110,Normont Pharmacy,Pieter,Schulz,pieter.schulz@normont-pharmacy.example,+49405550102,Bahnhofstraße,128b,34747,Kassel,DE,false,2018-05-26,Wholesale
+C-00111,Valberg Florist,Karin,Jansen,karin.jansen@valberg-florist.example,+31765550185,Molenweg,86b,8955 JL,Zwolle,NL,true,2016-03-25,Wholesale
+C-00112,Soldor Print Shop,Karin,Claes,karin.claes@soldor-print-shop.example,+31305550169,Havenkade,126,4514 CP,Amersfoort,NL,false,2019-02-23,Wholesale
+C-00113,Corkamp Florist,Sophie,Groen,sophie.groen@corkamp-florist.example,+31765550151,Nieuwstraat,178b,1014 MM,Breda,NL,false,2018-01-09,Wholesale
+C-00114,Keldor Florist,Hugo,Smits,hugo.smits@keldor-florist.example,+493515550184,Schulstraße,147b,34320,Kassel,DE,false,2018-07-08,Hospitality
+C-00115,Valmont Dental Practice,Sophie,Groen,sophie.groen@valmont-dental-practice.example,+49405550145,Bahnhofstraße,40b,01121,Dresden,DE,false,2022-08-17,Retail
+C-00116,Tarstra Hotel,Jan,van der Linden,jan.vanderlinden@tarstra-hotel.example,+31305550130,Dorpsstraat,33,9990 LR,Breda,NL,true,2024-03-27,Retail
+C-00117,Ostling Fitness,Pieter,Aalbers,pieter.aalbers@ostling-fitness.example,+493515550120,Lindenallee,177,28405,Bremen,DE,true,2022-04-05,Retail
+C-00118,Osthof Florist,Anna,Thijssen,anna.thijssen@osthof-florist.example,+493515550107,Hauptstraße,95,01473,Dresden,DE,false,2016-10-28,Hospitality
+C-00119,Solhof Dental Practice,Pieter,Brandt,pieter.brandt@solhof-dental-practice.example,+32165550173,Veldstraat,89a,2773,Hasselt,BE,false,2016-08-11,Wholesale
+C-00120,Wesmar Print Shop,Finn,Hartmann,finn.hartmann@wesmar-print-shop.example,+31205550143,Industrieweg,46b,7398 AG,Breda,NL,true,2017-10-23,Hospitality
+C-00121,Osthof Bookshop,Oskar,Hartmann,oskar.hartmann@osthof-bookshop.example,+49305550144,Bergstraße,119,99559,Erfurt,DE,false,2016-11-10,Hospitality
+C-00122,Normont Catering,Sophie,Fischer,sophie.fischer@normont-catering.example,+3295550118,Nieuwpoortlaan,129,1781,Gent,BE,true,2022-07-27,Public sector
+C-00123,Valven Garden Centre,Lars,Aalbers,lars.aalbers@valven-garden-centre.example,+31205550108,Industrieweg,26,3238 RB,Leiden,NL,true,2020-06-07,Wholesale
+C-00124,Valven Pharmacy,Marie,Peeters,marie.peeters@valven-pharmacy.example,+493415550171,Gartenweg,169,28956,Bremen,DE,true,2017-03-26,Public sector
+C-00125,Tardor Pharmacy,Daan,Lindqvist,daan.lindqvist@tardor-pharmacy.example,+31765550172,Nieuwstraat,123a,1185 VB,Arnhem,NL,true,2017-08-28,Public sector
+C-00126,Marling Bookshop,Nora,Quist,nora.quist@marling-bookshop.example,+31305550150,Dorpsstraat,23,6946 HE,Amersfoort,NL,false,2022-07-27,Public sector
+C-00127,Rinkamp Florist,Carla,Schulz,carla.schulz@rinkamp-florist.example,+31205550118,Molenweg,40b,3249 MC,Amersfoort,NL,false,2021-08-21,Wholesale
+C-00128,Fenwick Garden Centre,Anna,Dekker,anna.dekker@fenwick-garden-centre.example,+31765550117,Parkweg,149,1559 AP,Deventer,NL,false,2016-08-23,Wholesale
+C-00129,Wesmar Florist,Karin,Richter,karin.richter@wesmar-florist.example,+31385550115,Kerkstraat,87b,5199 XA,Utrecht,NL,true,2017-04-01,Public sector
+C-00130,Halmont Bakery,Olga,Hartmann,olga.hartmann@halmont-bakery.example,+31205550163,Lindenlaan,83,8581 NP,Deventer,NL,false,2019-03-16,Public sector
+C-00131,Valling Print Shop,Bram,Wagner,bram.wagner@valling-print-shop.example,+31205550159,Nieuwstraat,111b,6173 MN,Utrecht,NL,false,2024-03-27,Hospitality
+C-00132,Marling Print Shop,Lotte,van der Linden,lotte.vanderlinden@marling-print-shop.example,+493415550137,Schulstraße,82,01906,Dresden,DE,false,2023-12-27,Hospitality
+C-00133,Garhof Print Shop,Timo,Ivens,timo.ivens@garhof-print-shop.example,+32165550189,Brugstraat,160,9947,Leuven,BE,true,2015-06-11,Wholesale
+C-00134,Ostberg Opticians,Olga,Zijlstra,olga.zijlstra@ostberg-opticians.example,+31205550159,Parkweg,54,8715 BL,Zwolle,NL,false,2017-08-05,Public sector
+C-00135,Belmont Garden Centre,Marie,Dekker,marie.dekker@belmont-garden-centre.example,+31205550114,Lindenlaan,17,7016 GD,Breda,NL,false,2021-07-01,Public sector
+C-00136,Lomwick Hotel,Rosa,Maes,rosa.maes@lomwick-hotel.example,+31765550116,Molenweg,7,5902 XE,Leiden,NL,true,2016-06-02,Hospitality
+C-00137,Valdor Florist,Pieter,Brandt,pieter.brandt@valdor-florist.example,+31385550153,Parkweg,175b,4575 RR,Breda,NL,false,2020-11-19,Public sector
+C-00138,Kelmar Bakery,Emil,Aalbers,emil.aalbers@kelmar-bakery.example,+31385550123,Nieuwstraat,102,9287 PR,Utrecht,NL,true,2023-01-18,Wholesale
+C-00139,Corkamp Catering,Yara,Brandt,yara.brandt@corkamp-catering.example,+31765550154,Lindenlaan,112a,4590 DK,Amersfoort,NL,false,2024-07-09,Public sector
+C-00140,Garhof Catering,Karin,Maes,karin.maes@garhof-catering.example,+31305550133,Parkweg,113,3230 KD,Leiden,NL,true,2021-04-23,Retail
+C-00141,Marstra Florist,Anna,Richter,anna.richter@marstra-florist.example,+31385550152,Kerkstraat,128,2642 SX,Amersfoort,NL,true,2019-03-24,Public sector
+C-00142,Valstra Print Shop,Wendy,Oosterhuis,wendy.oosterhuis@valstra-print-shop.example,+31765550106,Lindenlaan,159a,4726 KM,Leiden,NL,true,2023-07-01,Wholesale
+C-00143,Pelkamp Print Shop,Finn,Thijssen,finn.thijssen@pelkamp-print-shop.example,+31765550128,Molenweg,150b,9235 EP,Leiden,NL,false,2017-08-05,Public sector
+C-00144,Dalberg Catering,Pieter,Eriksen,pieter.eriksen@dalberg-catering.example,+31305550145,Kerkstraat,69,2745 SM,Amersfoort,NL,false,2016-11-09,Hospitality
+C-00145,Ostwick Dental Practice,Tessa,van Dam,tessa.vandam@ostwick-dental-practice.example,+31385550192,Lindenlaan,136,3976 VB,Utrecht,NL,false,2016-10-18,Wholesale
+C-00146,Zanhof Bookshop,Niels,Peeters,niels.peeters@zanhof-bookshop.example,+31765550107,Nieuwstraat,78,1979 LE,Deventer,NL,true,2015-02-20,Retail
+C-00147,Belstra Bakery,Pieter,Zijlstra,pieter.zijlstra@belstra-bakery.example,+31305550157,Industrieweg,68b,2596 BA,Arnhem,NL,true,2024-07-22,Public sector
+C-00148,Marwick Bookshop,Wendy,de Boer,wendy.deboer@marwick-bookshop.example,+31765550168,Lindenlaan,136,8187 NJ,Breda,NL,true,2021-04-05,Public sector
+C-00149,Garling Florist,Niels,Vermeer,niels.vermeer@garling-florist.example,+32165550177,Stationsstraat,149,6150,Leuven,BE,false,2023-10-23,Retail
+C-00150,Dalberg Dental Practice,Nora,van der Linden,nora.vanderlinden@dalberg-dental-practice.example,+31765550160,Parkweg,168,6775 JM,Arnhem,NL,true,2016-12-16,Hospitality
+C-00151,Pelhof Cycles,Emil,Groen,emil.groen@pelhof-cycles.example,+493415550112,Mühlenweg,75,34435,Kassel,DE,true,2023-06-19,Retail
+C-00152,Zanhof Print Shop,Greta,Dekker,greta.dekker@zanhof-print-shop.example,+493515550129,Mühlenweg,156,06294,Halle,DE,false,2021-02-08,Wholesale
+C-00153,Marling Bakery,Greta,Aalbers,greta.aalbers@marling-bakery.example,+49405550147,Bahnhofstraße,118,06302,Halle,DE,true,2015-02-12,Wholesale
+C-00154,Marwick Bakery,Greta,Claes,greta.claes@marwick-bakery.example,+493415550162,Bergstraße,115,04447,Leipzig,DE,false,2020-08-05,Wholesale
+C-00155,Garmont Florist,Emil,van der Linden,emil.vanderlinden@garmont-florist.example,+49405550181,Mühlenweg,25,34674,Kassel,DE,true,2017-02-20,Hospitality
+C-00156,Rinven Florist,Iris,Quist,iris.quist@rinven-florist.example,+31205550178,Dorpsstraat,62,5634 CV,Breda,NL,true,2019-01-26,Wholesale
+C-00157,Ostdor Hotel,Felix,Jansen,felix.jansen@ostdor-hotel.example,+31765550142,Parkweg,111,9398 SJ,Deventer,NL,false,2016-09-01,Public sector
+C-00158,Zanmont Catering,Ruben,Vermeer,ruben.vermeer@zanmont-catering.example,+3225550141,Veldstraat,178,8968,Gent,BE,true,2016-11-06,Retail
+C-00159,Belkamp Cycles,Jan,Maes,jan.maes@belkamp-cycles.example,+493415550104,Bergstraße,20,28250,Bremen,DE,false,2023-09-25,Retail
+C-00160,Keldor Cycles,Oskar,Hofman,oskar.hofman@keldor-cycles.example,+31765550181,Kerkstraat,64a,8627 HB,Zwolle,NL,true,2024-08-25,Public sector
+C-00161,Marstra Dental Practice,Mila,Ivens,mila.ivens@marstra-dental-practice.example,+49405550180,Bergstraße,19a,04580,Leipzig,DE,false,2023-02-10,Wholesale
+C-00162,Tarmar Hotel,Tessa,van Dam,tessa.vandam@tarmar-hotel.example,+493515550174,Bergstraße,52a,04932,Leipzig,DE,true,2022-07-25,Hospitality
+C-00163,Wesdor Bakery,Victor,Jansen,victor.jansen@wesdor-bakery.example,+31765550144,Kerkstraat,150,8946 CA,Leiden,NL,true,2024-06-02,Public sector
+C-00164,Wesmont Print Shop,Ruben,Wagner,ruben.wagner@wesmont-print-shop.example,+31385550154,Industrieweg,158b,4444 PP,Utrecht,NL,true,2022-01-18,Public sector
+C-00165,Keldor Catering,Mila,Groen,mila.groen@keldor-catering.example,+3225550146,Stationsstraat,96,2158,Mechelen,BE,true,2024-06-18,Retail
+C-00166,Garkamp Florist,Sven,Quist,sven.quist@garkamp-florist.example,+31205550123,Industrieweg,105,3287 SB,Amersfoort,NL,true,2020-05-18,Hospitality
+C-00167,Dalstra Pharmacy,Mila,Brandt,mila.brandt@dalstra-pharmacy.example,+493415550144,Bahnhofstraße,52,99887,Erfurt,DE,true,2015-03-13,Wholesale
+C-00168,Pelkamp Hotel,Hugo,Smits,hugo.smits@pelkamp-hotel.example,+31385550145,Industrieweg,20,1607 RD,Zwolle,NL,true,2020-06-06,Public sector
+C-00169,Garmar Print Shop,Carla,Dekker,carla.dekker@garmar-print-shop.example,+31205550153,Industrieweg,139,5837 DN,Arnhem,NL,true,2022-11-22,Hospitality
+C-00170,Zanwick Florist,Olga,Neumann,olga.neumann@zanwick-florist.example,+31305550148,Parkweg,10,3618 SM,Utrecht,NL,true,2019-05-19,Retail
+C-00171,Ostwick Cycles,Carla,Ivens,carla.ivens@ostwick-cycles.example,+49405550160,Bergstraße,167,28313,Bremen,DE,false,2024-09-19,Retail
+C-00172,Halstra Pharmacy,Lotte,Claes,lotte.claes@halstra-pharmacy.example,+32165550130,Stationsstraat,29a,3648,Gent,BE,false,2022-04-01,Retail
+C-00173,Haldor Florist,Ute,Claes,ute.claes@haldor-florist.example,+31765550169,Lindenlaan,120b,7647 TB,Utrecht,NL,false,2019-08-25,Public sector
+C-00174,Garmar Hotel,Wendy,Oosterhuis,wendy.oosterhuis@garmar-hotel.example,+31205550139,Molenweg,139,2388 ED,Breda,NL,true,2017-01-14,Hospitality
+C-00175,Solven Bakery,Niels,Fischer,niels.fischer@solven-bakery.example,+31765550141,Kerkstraat,139,6145 RG,Arnhem,NL,false,2018-08-04,Hospitality
+C-00176,Beldor Catering,Nora,Neumann,nora.neumann@beldor-catering.example,+31765550107,Industrieweg,98,6859 PT,Amersfoort,NL,false,2020-09-24,Public sector
+C-00177,Normont Dental Practice,Anna,Vermeer,anna.vermeer@normont-dental-practice.example,+31305550116,Industrieweg,137,7908 VR,Utrecht,NL,false,2020-08-16,Hospitality
+C-00178,Corstra Florist,Sophie,Zijlstra,sophie.zijlstra@corstra-florist.example,+3295550122,Veldstraat,153b,4087,Mechelen,BE,true,2018-09-02,Public sector
+C-00179,Fenkamp Fitness,Anna,de Boer,anna.deboer@fenkamp-fitness.example,+31385550163,Parkweg,2,2071 GB,Zwolle,NL,true,2019-02-21,Retail
+C-00180,Zandor Hotel,Sophie,Ulrich,sophie.ulrich@zandor-hotel.example,+31385550155,Lindenlaan,109,8133 MX,Deventer,NL,false,2017-02-19,Wholesale
+C-00181,Fenling Garden Centre,Yara,Eriksen,yara.eriksen@fenling-garden-centre.example,+31385550164,Molenweg,158,2409 TN,Breda,NL,true,2022-05-02,Wholesale
+C-00182,Lomdor Florist,Marie,Schulz,marie.schulz@lomdor-florist.example,+49305550133,Mühlenweg,7,34531,Kassel,DE,true,2015-03-18,Hospitality
+C-00183,Lomven Bookshop,Sven,Hofman,sven.hofman@lomven-bookshop.example,+493515550113,Lindenallee,131,99623,Erfurt,DE,false,2023-06-25,Public sector
+C-00184,Tarhof Pharmacy,Marie,Lindqvist,marie.lindqvist@tarhof-pharmacy.example,+31385550162,Kerkstraat,166b,1247 CK,Amersfoort,NL,false,2017-12-23,Public sector
+C-00185,Solmont Print Shop,Marie,Schulz,marie.schulz@solmont-print-shop.example,+31205550167,Molenweg,76,5234 VE,Utrecht,NL,true,2024-03-05,Wholesale
+C-00186,Weshof Fitness,Karin,Wagner,karin.wagner@weshof-fitness.example,+3225550155,Veldstraat,91a,1594,Leuven,BE,false,2019-03-11,Wholesale
+C-00187,Rinhof Opticians,Olga,van Dam,olga.vandam@rinhof-opticians.example,+31765550121,Havenkade,80b,4614 LJ,Deventer,NL,false,2020-11-22,Wholesale
+C-00188,Norhof Dental Practice,Wendy,van der Linden,wendy.vanderlinden@norhof-dental-practice.example,+31305550167,Parkweg,141,7095 DR,Utrecht,NL,false,2020-01-28,Retail
+C-00189,Keldor Print Shop,Niels,van der Linden,niels.vanderlinden@keldor-print-shop.example,+31305550191,Parkweg,8a,6527 RK,Breda,NL,true,2023-10-26,Wholesale
+C-00190,Cormont Catering,Tessa,Brandt,tessa.brandt@cormont-catering.example,+31385550161,Parkweg,118,9017 VM,Leiden,NL,false,2019-07-23,Public sector
+C-00191,Solkamp Pharmacy,Finn,Aalbers,finn.aalbers@solkamp-pharmacy.example,+31385550119,Kerkstraat,29a,1302 GB,Amersfoort,NL,true,2020-07-10,Wholesale
+C-00192,Valhof Garden Centre,Sven,Eriksen,sven.eriksen@valhof-garden-centre.example,+49405550138,Gartenweg,110,28185,Bremen,DE,true,2024-02-17,Hospitality
+C-00193,Fenberg Catering,Marie,Wagner,marie.wagner@fenberg-catering.example,+31205550128,Lindenlaan,69,5495 JE,Zwolle,NL,false,2021-09-02,Wholesale
+C-00194,Dalmont Bakery,Felix,Thijssen,felix.thijssen@dalmont-bakery.example,+493515550182,Hauptstraße,66b,01595,Dresden,DE,false,2019-08-09,Hospitality
+C-00195,Lomdor Garden Centre,Yara,Thijssen,yara.thijssen@lomdor-garden-centre.example,+31385550154,Nieuwstraat,165,3042 MZ,Leiden,NL,true,2017-02-26,Retail
+C-00196,Dalberg Bakery,Lotte,Eriksen,lotte.eriksen@dalberg-bakery.example,+31305550144,Kerkstraat,36,1910 ZJ,Amersfoort,NL,true,2024-06-17,Public sector
+C-00197,Marling Garden Centre,Mila,Vermeer,mila.vermeer@marling-garden-centre.example,+31385550156,Molenweg,30b,6301 PV,Leiden,NL,true,2022-02-26,Hospitality
+C-00198,Lomven Florist,Daan,Lindqvist,daan.lindqvist@lomven-florist.example,+31205550169,Kerkstraat,109,8701 SX,Utrecht,NL,false,2020-09-02,Public sector
+C-00199,Lommont Garden Centre,Sophie,Eriksen,sophie.eriksen@lommont-garden-centre.example,+3225550107,Brugstraat,165,8249,Leuven,BE,false,2020-07-19,Public sector
+C-00200,Garstra Bookshop,Emil,Jansen,emil.jansen@garstra-bookshop.example,+3295550111,Nieuwpoortlaan,87,4167,Hasselt,BE,false,2018-05-01,Public sector
+C-00201,Zanmar Hotel,Eva,Dekker,eva.dekker@zanmar-hotel.example,+31305550168,Lindenlaan,109,5626 LR,Amersfoort,NL,false,2017-08-19,Public sector
+C-00202,Zanhof Pharmacy,Ute,Richter,ute.richter@zanhof-pharmacy.example,+31205550173,Industrieweg,48,1334 BL,Arnhem,NL,true,2017-02-03,Hospitality
+C-00203,Belmar Catering,Mila,Smits,mila.smits@belmar-catering.example,+3225550125,Veldstraat,37,5221,Gent,BE,true,2023-02-15,Public sector
+C-00204,Dalmont Florist,Jan,Oosterhuis,jan.oosterhuis@dalmont-florist.example,+31765550126,Industrieweg,115a,2460 GZ,Arnhem,NL,true,2016-12-06,Hospitality
+C-00205,Fenling Hotel,Rosa,Brandt,rosa.brandt@fenling-hotel.example,+3225550196,Nieuwpoortlaan,25,5449,Hasselt,BE,false,2016-07-26,Hospitality
+C-00206,Belwick Opticians,Eva,Smits,eva.smits@belwick-opticians.example,+31205550181,Industrieweg,177,8253 MP,Leiden,NL,false,2023-12-03,Hospitality
+C-00207,Corberg Florist,Ruben,Vermeer,ruben.vermeer@corberg-florist.example,+49405550114,Mühlenweg,41,34465,Kassel,DE,true,2019-08-02,Hospitality
+C-00208,Belberg Dental Practice,Greta,Claes,greta.claes@belberg-dental-practice.example,+493515550193,Lindenallee,90,06909,Halle,DE,false,2021-08-18,Wholesale
+C-00209,Pelmar Pharmacy,Finn,Claes,finn.claes@pelmar-pharmacy.example,+31765550104,Parkweg,42,9336 NJ,Deventer,NL,true,2018-05-04,Wholesale
+C-00210,Valwick Garden Centre,Yara,Wagner,yara.wagner@valwick-garden-centre.example,+32165550105,Kerkplein,101b,5304,Mechelen,BE,true,2016-10-26,Public sector
+C-00211,Corstra Pharmacy,Emil,Richter,emil.richter@corstra-pharmacy.example,+31765550116,Parkweg,175,9719 MB,Utrecht,NL,false,2016-05-15,Wholesale
+C-00212,Kelling Fitness,Sven,Richter,sven.richter@kelling-fitness.example,+49305550144,Hauptstraße,56,28899,Bremen,DE,false,2022-07-20,Retail
+C-00213,Lommar Opticians,Marie,van Dam,marie.vandam@lommar-opticians.example,+31305550107,Lindenlaan,65b,3359 JZ,Leiden,NL,true,2019-05-01,Retail
+C-00214,Lommont Bookshop,Marie,Lindqvist,marie.lindqvist@lommont-bookshop.example,+31305550133,Nieuwstraat,68,7632 DX,Deventer,NL,false,2016-11-28,Hospitality
+C-00215,Ostmont Cycles,Karin,Wagner,karin.wagner@ostmont-cycles.example,+31205550107,Nieuwstraat,118a,8953 VP,Deventer,NL,true,2019-03-23,Public sector
+C-00216,Weshof Pharmacy,Anna,Vermeer,anna.vermeer@weshof-pharmacy.example,+31385550191,Nieuwstraat,19a,4810 KJ,Breda,NL,false,2018-07-28,Retail
+C-00217,Norstra Fitness,Tessa,Neumann,tessa.neumann@norstra-fitness.example,+31305550177,Nieuwstraat,140,2478 LM,Deventer,NL,false,2023-08-02,Retail
+C-00218,Belven Pharmacy,Ruben,van der Linden,ruben.vanderlinden@belven-pharmacy.example,+493415550139,Bahnhofstraße,174,06656,Halle,DE,false,2021-03-11,Public sector
+C-00219,Wesstra Opticians,Greta,Hartmann,greta.hartmann@wesstra-opticians.example,+3295550183,Brugstraat,154a,2277,Mechelen,BE,true,2019-12-25,Wholesale
+C-00220,Kelling Catering,Nora,Lindqvist,nora.lindqvist@kelling-catering.example,+3295550191,Veldstraat,19a,7945,Leuven,BE,true,2022-04-26,Hospitality
+C-00221,Zandor Cycles,Iris,Lindqvist,iris.lindqvist@zandor-cycles.example,+49305550117,Schulstraße,180,99663,Erfurt,DE,false,2017-11-08,Public sector
+C-00222,Weshof Opticians,Oskar,Dekker,oskar.dekker@weshof-opticians.example,+31765550137,Parkweg,179,1141 EL,Amersfoort,NL,true,2021-09-03,Retail
+C-00223,Tarstra Dental Practice,Felix,Wagner,felix.wagner@tarstra-dental-practice.example,+31205550112,Nieuwstraat,108a,7769 ZN,Leiden,NL,false,2017-10-19,Public sector
+C-00224,Lomling Cycles,Carla,Maes,carla.maes@lomling-cycles.example,+49405550106,Bahnhofstraße,151b,28387,Bremen,DE,false,2021-05-16,Public sector
+C-00225,Markamp Bakery,Jan,Ulrich,jan.ulrich@markamp-bakery.example,+31765550122,Nieuwstraat,143a,6945 TP,Deventer,NL,false,2022-08-20,Hospitality
+C-00226,Ostwick Print Shop,Bram,Neumann,bram.neumann@ostwick-print-shop.example,+31765550150,Molenweg,5,1359 DN,Utrecht,NL,true,2016-12-11,Hospitality
+C-00227,Fendor Garden Centre,Karin,Maes,karin.maes@fendor-garden-centre.example,+31385550138,Industrieweg,156,6995 DS,Amersfoort,NL,false,2017-08-25,Public sector
+C-00228,Wesberg Bookshop,Lena,Fischer,lena.fischer@wesberg-bookshop.example,+31205550137,Lindenlaan,34,2013 SA,Utrecht,NL,true,2017-05-03,Public sector
+C-00229,Marstra Print Shop,Greta,Kramer,greta.kramer@marstra-print-shop.example,+3295550124,Nieuwpoortlaan,72b,8279,Hasselt,BE,true,2019-06-09,Public sector
+C-00230,Fendor Bakery,Felix,Quist,felix.quist@fendor-bakery.example,+31385550186,Molenweg,36,5625 MA,Utrecht,NL,false,2020-07-06,Public sector
+C-00231,Solling Pharmacy,Lars,van der Linden,lars.vanderlinden@solling-pharmacy.example,+31205550129,Dorpsstraat,32,5716 PX,Arnhem,NL,false,2024-11-15,Wholesale
+C-00232,Marmar Garden Centre,Hanna,Richter,hanna.richter@marmar-garden-centre.example,+31305550127,Lindenlaan,163,6143 TZ,Utrecht,NL,true,2015-09-28,Public sector
+C-00233,Halven Garden Centre,Iris,Zijlstra,iris.zijlstra@halven-garden-centre.example,+31205550175,Parkweg,129,2344 PT,Arnhem,NL,true,2021-11-02,Retail
+C-00234,Marstra Pharmacy,Jan,Maes,jan.maes@marstra-pharmacy.example,+31205550108,Lindenlaan,146a,4863 SV,Breda,NL,false,2019-12-28,Public sector
+C-00235,Norkamp Bakery,Mila,de Boer,mila.deboer@norkamp-bakery.example,+31305550143,Nieuwstraat,109,1550 JH,Utrecht,NL,false,2018-05-08,Public sector
+C-00236,Garven Catering,Karin,Wagner,karin.wagner@garven-catering.example,+31385550187,Havenkade,91,7533 HK,Leiden,NL,true,2017-07-02,Hospitality
+C-00237,Kelwick Fitness,Carla,Brandt,carla.brandt@kelwick-fitness.example,+31765550112,Lindenlaan,66,7247 KP,Arnhem,NL,false,2019-07-22,Retail
+C-00238,Lomkamp Catering,Sven,Fischer,sven.fischer@lomkamp-catering.example,+31305550179,Industrieweg,29b,2272 BZ,Arnhem,NL,true,2024-07-20,Public sector
+C-00239,Norberg Garden Centre,Karin,Quist,karin.quist@norberg-garden-centre.example,+31765550114,Havenkade,95,3925 RS,Zwolle,NL,false,2017-09-28,Public sector
+C-00240,Wesven Print Shop,Lukas,Kramer,lukas.kramer@wesven-print-shop.example,+49305550138,Bahnhofstraße,66b,28265,Bremen,DE,false,2022-04-18,Public sector
+C-00241,Pelstra Pharmacy,Lars,Ulrich,lars.ulrich@pelstra-pharmacy.example,+31205550103,Parkweg,39,6228 KL,Deventer,NL,true,2017-02-05,Public sector
+C-00242,Corling Cycles,Lukas,Ulrich,lukas.ulrich@corling-cycles.example,+31385550180,Havenkade,120,2807 DH,Arnhem,NL,false,2015-11-04,Public sector
+C-00243,Kelling Bookshop,Yara,Richter,yara.richter@kelling-bookshop.example,+49305550126,Gartenweg,174,99768,Erfurt,DE,false,2022-12-07,Hospitality
+C-00244,Ostberg Bakery,Olga,Brandt,olga.brandt@ostberg-bakery.example,+31385550165,Molenweg,117,4607 CK,Arnhem,NL,true,2020-07-13,Hospitality
+C-00245,Nordor Dental Practice,Rosa,Ivens,rosa.ivens@nordor-dental-practice.example,+493515550151,Lindenallee,25b,01164,Dresden,DE,false,2016-10-17,Public sector
+C-00246,Belling Cycles,Lotte,Thijssen,lotte.thijssen@belling-cycles.example,+31205550134,Industrieweg,90,4358 RM,Arnhem,NL,false,2022-09-03,Public sector
+C-00247,Norstra Print Shop,Daan,Richter,daan.richter@norstra-print-shop.example,+49405550181,Lindenallee,44b,01410,Dresden,DE,true,2017-02-08,Hospitality
+C-00248,Lomkamp Bookshop,Timo,Quist,timo.quist@lomkamp-bookshop.example,+31205550187,Molenweg,82,5261 VN,Breda,NL,true,2019-08-21,Retail
+C-00249,Corberg Catering,Carla,Ulrich,carla.ulrich@corberg-catering.example,+31765550183,Molenweg,164,6032 XR,Breda,NL,false,2015-02-15,Retail
+C-00250,Dalberg Pharmacy,Eva,Wagner,eva.wagner@dalberg-pharmacy.example,+31765550175,Lindenlaan,50,7019 JL,Utrecht,NL,true,2022-02-25,Retail
+C-00251,Halmar Pharmacy,Bram,Ulrich,bram.ulrich@halmar-pharmacy.example,+3225550115,Stationsstraat,74,9109,Hasselt,BE,true,2024-08-19,Retail
+C-00252,Dalling Bakery,Lotte,Hofman,lotte.hofman@dalling-bakery.example,+3225550168,Brugstraat,75b,7204,Hasselt,BE,true,2018-05-02,Wholesale
+C-00253,Belkamp Dental Practice,Tessa,Peeters,tessa.peeters@belkamp-dental-practice.example,+31205550160,Molenweg,23a,8550 HM,Leiden,NL,true,2022-02-16,Public sector
+C-00254,Zandor Bakery,Lena,Richter,lena.richter@zandor-bakery.example,+49305550128,Bahnhofstraße,149,01563,Dresden,DE,true,2015-05-16,Retail
+C-00255,Tarmont Opticians,Hugo,Schulz,hugo.schulz@tarmont-opticians.example,+32165550140,Kerkplein,19,5232,Mechelen,BE,false,2016-05-07,Wholesale
+C-00256,Solhof Print Shop,Anna,Richter,anna.richter@solhof-print-shop.example,+31205550101,Kerkstraat,54,6405 LX,Amersfoort,NL,false,2018-10-05,Retail
+C-00257,Ostmont Fitness,Carla,Vermeer,carla.vermeer@ostmont-fitness.example,+31205550126,Lindenlaan,169,7936 JH,Breda,NL,false,2020-07-28,Public sector
+C-00258,Pelling Bakery,Felix,Lindqvist,felix.lindqvist@pelling-bakery.example,+31765550180,Kerkstraat,47a,3288 XJ,Deventer,NL,false,2019-11-01,Retail
+C-00259,Marhof Dental Practice,Pieter,Oosterhuis,pieter.oosterhuis@marhof-dental-practice.example,+31305550175,Kerkstraat,163,2219 NX,Amersfoort,NL,true,2016-03-05,Wholesale
+C-00260,Zanmont Dental Practice,Lukas,Ivens,lukas.ivens@zanmont-dental-practice.example,+49405550156,Schulstraße,164b,34292,Kassel,DE,true,2016-03-06,Hospitality
+C-00261,Halven Cycles,Ruben,Lindqvist,ruben.lindqvist@halven-cycles.example,+493515550174,Bergstraße,6,06050,Halle,DE,true,2024-12-13,Public sector
+C-00262,Lomberg Florist,Olga,Maes,olga.maes@lomberg-florist.example,+31765550127,Parkweg,164,6271 PD,Amersfoort,NL,false,2024-10-01,Wholesale
+C-00263,Pelberg Print Shop,Jan,Claes,jan.claes@pelberg-print-shop.example,+31205550153,Dorpsstraat,75,2573 GT,Deventer,NL,true,2016-10-06,Wholesale
+C-00264,Marwick Dental Practice,Lars,Schulz,lars.schulz@marwick-dental-practice.example,+31765550125,Molenweg,131,4195 PR,Zwolle,NL,false,2015-04-19,Retail
+C-00265,Fenberg Garden Centre,Lena,Smits,lena.smits@fenberg-garden-centre.example,+31385550132,Parkweg,37a,9976 MD,Amersfoort,NL,true,2023-10-13,Retail
+C-00266,Pelhof Opticians,Marie,Fischer,marie.fischer@pelhof-opticians.example,+31385550126,Lindenlaan,63b,9813 KV,Arnhem,NL,true,2015-04-26,Wholesale
+C-00267,Corwick Print Shop,Lena,Vermeer,lena.vermeer@corwick-print-shop.example,+31765550168,Molenweg,33,6847 LH,Breda,NL,true,2019-01-01,Retail
+C-00268,Solmar Cycles,Eva,Hofman,eva.hofman@solmar-cycles.example,+493515550156,Lindenallee,178a,34620,Kassel,DE,true,2017-04-08,Retail
+C-00269,Pelberg Florist,Eva,Ulrich,eva.ulrich@pelberg-florist.example,+31385550184,Molenweg,20b,8717 JB,Leiden,NL,true,2016-07-24,Hospitality
+C-00270,Fenmar Bookshop,Ruben,Schulz,ruben.schulz@fenmar-bookshop.example,+31305550129,Molenweg,124,5789 KV,Arnhem,NL,false,2018-03-23,Retail
+C-00271,Lomdor Catering,Iris,Maes,iris.maes@lomdor-catering.example,+31765550198,Havenkade,50a,3679 HH,Amersfoort,NL,false,2019-10-17,Retail
+C-00272,Lomberg Bookshop,Anna,Claes,anna.claes@lomberg-bookshop.example,+31765550177,Lindenlaan,4,3252 MK,Utrecht,NL,true,2019-04-27,Retail
+C-00273,Fenling Bakery,Finn,Peeters,finn.peeters@fenling-bakery.example,+31385550179,Havenkade,38b,9134 XT,Amersfoort,NL,true,2022-01-12,Public sector
+C-00274,Marmont Catering,Timo,Neumann,timo.neumann@marmont-catering.example,+31205550143,Molenweg,129,3992 LP,Arnhem,NL,true,2022-12-17,Hospitality
+C-00275,Dalwick Opticians,Emil,Hofman,emil.hofman@dalwick-opticians.example,+32165550164,Kerkplein,45b,3009,Leuven,BE,true,2021-06-15,Wholesale
+C-00276,Zanberg Bookshop,Bram,Schulz,bram.schulz@zanberg-bookshop.example,+31385550167,Havenkade,18,9654 BE,Arnhem,NL,true,2016-01-11,Retail
+C-00277,Norwick Florist,Tessa,Keller,tessa.keller@norwick-florist.example,+32165550162,Kerkplein,116a,2747,Gent,BE,true,2016-04-21,Hospitality
+C-00278,Tarberg Florist,Hanna,Hofman,hanna.hofman@tarberg-florist.example,+49305550109,Schulstraße,176b,04870,Leipzig,DE,true,2022-06-12,Wholesale
+C-00279,Corberg Garden Centre,Anna,Brandt,anna.brandt@corberg-garden-centre.example,+31765550184,Kerkstraat,83b,6234 BZ,Breda,NL,true,2015-07-01,Retail
+C-00280,Pelstra Opticians,Mila,de Boer,mila.deboer@pelstra-opticians.example,+31305550113,Havenkade,1a,5456 ZC,Deventer,NL,true,2021-11-10,Retail
+C-00281,Solwick Opticians,Olga,Brandt,olga.brandt@solwick-opticians.example,+31205550121,Parkweg,33,7328 JR,Deventer,NL,true,2022-03-24,Retail
+C-00282,Belkamp Bookshop,Lars,Dekker,lars.dekker@belkamp-bookshop.example,+31385550152,Molenweg,51,1584 SS,Arnhem,NL,true,2015-03-23,Wholesale
+C-00283,Lomven Cycles,Sophie,Lindqvist,sophie.lindqvist@lomven-cycles.example,+493415550177,Gartenweg,137,34493,Kassel,DE,true,2020-07-12,Wholesale
+C-00284,Garling Dental Practice,Lukas,Keller,lukas.keller@garling-dental-practice.example,+49405550116,Bahnhofstraße,153b,04521,Leipzig,DE,true,2021-05-27,Public sector
+C-00285,Halven Florist,Iris,Oosterhuis,iris.oosterhuis@halven-florist.example,+32165550139,Veldstraat,124,4065,Hasselt,BE,true,2023-02-17,Retail
+C-00286,Kelkamp Catering,Carla,Richter,carla.richter@kelkamp-catering.example,+3295550159,Kerkplein,25,2275,Mechelen,BE,true,2020-09-27,Wholesale
+C-00287,Lomberg Hotel,Lena,Neumann,lena.neumann@lomberg-hotel.example,+493415550165,Bahnhofstraße,29,01448,Dresden,DE,true,2019-09-16,Public sector
+C-00288,Corven Cycles,Marie,Neumann,marie.neumann@corven-cycles.example,+31305550158,Molenweg,57b,8416 JS,Breda,NL,false,2018-03-21,Wholesale
+C-00289,Lomdor Bakery,Ruben,Fischer,ruben.fischer@lomdor-bakery.example,+31385550121,Lindenlaan,149,6595 MK,Breda,NL,true,2020-03-11,Public sector
+C-00290,Rinmar Garden Centre,Oskar,Kramer,oskar.kramer@rinmar-garden-centre.example,+31305550172,Havenkade,61b,4855 DL,Amersfoort,NL,true,2020-01-15,Wholesale
+C-00291,Lomhof Print Shop,Wendy,van der Linden,wendy.vanderlinden@lomhof-print-shop.example,+49305550146,Bergstraße,179a,99622,Erfurt,DE,true,2019-08-16,Wholesale
+C-00292,Gardor Bookshop,Iris,Brandt,iris.brandt@gardor-bookshop.example,+31385550160,Nieuwstraat,170b,9783 JM,Arnhem,NL,true,2016-11-14,Public sector
+C-00293,Halmar Bakery,Greta,Thijssen,greta.thijssen@halmar-bakery.example,+31205550120,Industrieweg,49b,7092 TM,Breda,NL,false,2018-10-11,Wholesale
+C-00294,Normont Print Shop,Finn,Peeters,finn.peeters@normont-print-shop.example,+31385550129,Havenkade,35b,9704 JK,Arnhem,NL,false,2023-12-08,Retail
+C-00295,Kelmont Hotel,Yara,Eriksen,yara.eriksen@kelmont-hotel.example,+32165550140,Stationsstraat,17,4881,Leuven,BE,false,2020-11-02,Public sector
+C-00296,Solven Garden Centre,Jan,Smits,jan.smits@solven-garden-centre.example,+49405550120,Hauptstraße,123,28369,Bremen,DE,true,2017-10-05,Retail
+C-00297,Garberg Cycles,Ruben,Zijlstra,ruben.zijlstra@garberg-cycles.example,+49405550113,Bergstraße,40,28617,Bremen,DE,false,2021-02-09,Wholesale
+C-00298,Garhof Hotel,Wendy,Vermeer,wendy.vermeer@garhof-hotel.example,+3225550161,Kerkplein,35,5303,Leuven,BE,false,2023-08-21,Retail
+C-00299,Rinwick Cycles,Hugo,Hartmann,hugo.hartmann@rinwick-cycles.example,+493415550197,Schulstraße,91b,34311,Kassel,DE,false,2023-09-26,Wholesale
+C-00300,Valling Opticians,Olga,Quist,olga.quist@valling-opticians.example,+493515550148,Gartenweg,48,34357,Kassel,DE,true,2019-04-27,Wholesale
+C-00301,Wesstra Fitness,Marie,van Dam,marie.vandam@wesstra-fitness.example,+493515550139,Mühlenweg,120,99277,Erfurt,DE,false,2022-11-09,Wholesale
+C-00302,Zanmar Pharmacy,Tessa,Fischer,tessa.fischer@zanmar-pharmacy.example,+31205550180,Molenweg,165a,8890 KE,Amersfoort,NL,true,2015-12-16,Retail
+C-00303,Zanstra Hotel,Greta,Aalbers,greta.aalbers@zanstra-hotel.example,+31385550160,Industrieweg,160,8370 XX,Leiden,NL,true,2017-03-27,Hospitality
+C-00304,Soldor Pharmacy,Tessa,Oosterhuis,tessa.oosterhuis@soldor-pharmacy.example,+31305550154,Dorpsstraat,96a,3325 MM,Arnhem,NL,false,2016-06-17,Public sector
+C-00305,Halkamp Hotel,Anna,Dekker,anna.dekker@halkamp-hotel.example,+31765550188,Industrieweg,23b,3132 EL,Arnhem,NL,false,2017-09-12,Public sector
+C-00306,Valling Fitness,Victor,Lindqvist,victor.lindqvist@valling-fitness.example,+31305550137,Dorpsstraat,88,9643 TA,Leiden,NL,false,2024-11-27,Hospitality
+C-00307,Halkamp Fitness,Eva,Vermeer,eva.vermeer@halkamp-fitness.example,+3225550134,Brugstraat,50a,7871,Mechelen,BE,true,2024-07-23,Retail
+C-00308,Wesmont Opticians,Bram,Schulz,bram.schulz@wesmont-opticians.example,+49305550144,Hauptstraße,144,06471,Halle,DE,false,2015-08-28,Wholesale
+C-00309,Belmar Opticians,Sophie,Quist,sophie.quist@belmar-opticians.example,+31305550181,Industrieweg,166,6271 ZS,Zwolle,NL,false,2016-08-01,Retail
+C-00310,Pelling Fitness,Timo,Wagner,timo.wagner@pelling-fitness.example,+31385550164,Dorpsstraat,76,4656 HK,Amersfoort,NL,false,2017-06-28,Public sector
+C-00311,Fenkamp Hotel,Pieter,Brandt,pieter.brandt@fenkamp-hotel.example,+31305550115,Industrieweg,68,2460 GP,Zwolle,NL,true,2023-10-02,Wholesale
+C-00312,Zanstra Florist,Bram,Keller,bram.keller@zanstra-florist.example,+31385550182,Lindenlaan,144b,5166 GZ,Amersfoort,NL,true,2022-12-26,Public sector
+C-00313,Rinling Pharmacy,Marie,Aalbers,marie.aalbers@rinling-pharmacy.example,+493415550130,Mühlenweg,57b,28264,Bremen,DE,false,2015-12-14,Retail
+C-00314,Lomhof Opticians,Timo,Vermeer,timo.vermeer@lomhof-opticians.example,+31385550130,Parkweg,126,7698 BB,Leiden,NL,true,2023-05-24,Retail
+C-00315,Ostberg Fitness,Olga,Claes,olga.claes@ostberg-fitness.example,+49305550107,Schulstraße,62b,34186,Kassel,DE,true,2022-05-22,Wholesale
+C-00316,Osthof Opticians,Ute,Jansen,ute.jansen@osthof-opticians.example,+3295550183,Stationsstraat,23,1538,Mechelen,BE,true,2016-01-21,Wholesale
+C-00317,Halhof Fitness,Sven,Groen,sven.groen@halhof-fitness.example,+31765550154,Dorpsstraat,136,8902 XZ,Zwolle,NL,true,2021-12-07,Wholesale
+C-00318,Soldor Garden Centre,Mila,Ulrich,mila.ulrich@soldor-garden-centre.example,+31385550148,Havenkade,119a,7521 BK,Leiden,NL,true,2018-12-02,Hospitality
+C-00319,Zanhof Bakery,Sophie,Quist,sophie.quist@zanhof-bakery.example,+31385550190,Havenkade,96b,4043 ZJ,Leiden,NL,true,2016-01-07,Wholesale
+C-00320,Cormont Dental Practice,Sven,Aalbers,sven.aalbers@cormont-dental-practice.example,+31385550195,Parkweg,77a,3784 AH,Breda,NL,false,2021-03-03,Retail
+C-00321,Cormont Garden Centre,Bram,Richter,bram.richter@cormont-garden-centre.example,+31305550130,Kerkstraat,65,6320 ZH,Deventer,NL,false,2019-05-06,Retail
+C-00322,Kelberg Cycles,Victor,Brandt,victor.brandt@kelberg-cycles.example,+31385550111,Industrieweg,39,6083 HL,Amersfoort,NL,true,2021-07-12,Public sector
+C-00323,Mardor Dental Practice,Emil,Jansen,emil.jansen@mardor-dental-practice.example,+31765550151,Lindenlaan,179,6361 GR,Amersfoort,NL,true,2015-01-01,Wholesale
+C-00324,Corhof Dental Practice,Lena,Smits,lena.smits@corhof-dental-practice.example,+31205550124,Dorpsstraat,64,8707 AM,Amersfoort,NL,true,2024-03-28,Public sector
+C-00325,Pelmont Dental Practice,Ruben,Jansen,ruben.jansen@pelmont-dental-practice.example,+493515550152,Mühlenweg,42b,28178,Bremen,DE,false,2015-09-20,Hospitality
+C-00326,Rinstra Catering,Bram,Groen,bram.groen@rinstra-catering.example,+49405550191,Gartenweg,114a,06767,Halle,DE,true,2018-07-06,Hospitality
+C-00327,Marstra Bookshop,Ute,Claes,ute.claes@marstra-bookshop.example,+31385550142,Industrieweg,164,4436 DD,Deventer,NL,true,2022-11-02,Hospitality
+C-00328,Cormont Bakery,Oskar,Zijlstra,oskar.zijlstra@cormont-bakery.example,+31385550133,Kerkstraat,163,9108 XD,Arnhem,NL,false,2021-10-05,Retail
+C-00329,Marhof Hotel,Timo,Kramer,timo.kramer@marhof-hotel.example,+31765550167,Parkweg,69,8912 PN,Zwolle,NL,false,2019-01-20,Public sector
+C-00330,Lomhof Pharmacy,Hugo,Neumann,hugo.neumann@lomhof-pharmacy.example,+31205550121,Dorpsstraat,10b,1446 AS,Arnhem,NL,true,2017-04-02,Retail
+C-00331,Pelven Opticians,Niels,Keller,niels.keller@pelven-opticians.example,+49405550183,Lindenallee,12,04488,Leipzig,DE,false,2024-12-18,Public sector
+C-00332,Dalstra Opticians,Sven,Keller,sven.keller@dalstra-opticians.example,+31385550117,Lindenlaan,42,8914 ER,Breda,NL,false,2019-05-24,Retail
+C-00333,Normont Fitness,Jonas,Vermeer,jonas.vermeer@normont-fitness.example,+32165550134,Kerkplein,21,6299,Leuven,BE,false,2023-11-09,Wholesale
+C-00334,Kelven Pharmacy,Niels,Richter,niels.richter@kelven-pharmacy.example,+31205550170,Parkweg,31,6798 KL,Zwolle,NL,true,2020-01-15,Wholesale
+C-00335,Norhof Fitness,Bram,Vermeer,bram.vermeer@norhof-fitness.example,+49405550125,Schulstraße,167,04881,Leipzig,DE,false,2017-06-20,Wholesale
+C-00336,Valwick Opticians,Marie,Vermeer,marie.vermeer@valwick-opticians.example,+31765550155,Lindenlaan,43,5324 ZN,Breda,NL,false,2020-02-25,Retail
+C-00337,Norstra Pharmacy,Finn,Brandt,finn.brandt@norstra-pharmacy.example,+31385550144,Parkweg,82,2869 MK,Deventer,NL,true,2015-01-15,Wholesale
+C-00338,Dalmar Garden Centre,Emil,Eriksen,emil.eriksen@dalmar-garden-centre.example,+3295550156,Kerkplein,54,7018,Gent,BE,true,2015-07-19,Hospitality
+C-00339,Kelstra Dental Practice,Ruben,Neumann,ruben.neumann@kelstra-dental-practice.example,+31765550101,Parkweg,103,4253 KN,Utrecht,NL,true,2020-01-11,Public sector
+C-00340,Solven Cycles,Oskar,Groen,oskar.groen@solven-cycles.example,+3295550150,Brugstraat,130,4580,Leuven,BE,true,2017-03-24,Wholesale
+C-00341,Zanmont Opticians,Emil,de Boer,emil.deboer@zanmont-opticians.example,+49305550163,Lindenallee,44,28016,Bremen,DE,true,2016-07-19,Public sector
+C-00342,Fenstra Bookshop,Mila,Richter,mila.richter@fenstra-bookshop.example,+31765550161,Molenweg,106a,1224 BA,Zwolle,NL,false,2022-07-22,Hospitality
+C-00343,Beldor Bakery,Oskar,Smits,oskar.smits@beldor-bakery.example,+493415550130,Lindenallee,71a,04187,Leipzig,DE,false,2015-02-23,Retail
+C-00344,Halberg Florist,Sven,Hartmann,sven.hartmann@halberg-florist.example,+31205550118,Parkweg,66b,1966 RX,Arnhem,NL,true,2021-09-16,Wholesale
+C-00345,Ostberg Garden Centre,Felix,Eriksen,felix.eriksen@ostberg-garden-centre.example,+32165550166,Kerkplein,56,1648,Hasselt,BE,false,2015-01-04,Hospitality
+C-00346,Wesmont Cycles,Lotte,Vermeer,lotte.vermeer@wesmont-cycles.example,+31385550193,Molenweg,16,8460 EH,Breda,NL,true,2023-11-12,Wholesale
+C-00347,Wesmont Florist,Lotte,Fischer,lotte.fischer@wesmont-florist.example,+493415550171,Schulstraße,127,01004,Dresden,DE,true,2020-09-04,Wholesale
+C-00348,Rinhof Bakery,Wendy,Maes,wendy.maes@rinhof-bakery.example,+31305550191,Industrieweg,148b,7397 ZC,Breda,NL,true,2021-11-19,Wholesale
+C-00349,Pelling Catering,Eva,van Dam,eva.vandam@pelling-catering.example,+493415550114,Gartenweg,93,99252,Erfurt,DE,true,2022-09-28,Wholesale
+C-00350,Garstra Florist,Timo,Groen,timo.groen@garstra-florist.example,+31385550180,Kerkstraat,172,8569 PS,Arnhem,NL,true,2022-01-06,Public sector
+C-00351,Cormar Bakery,Karin,Fischer,karin.fischer@cormar-bakery.example,+49305550152,Hauptstraße,18,01370,Dresden,DE,false,2021-05-24,Retail
+C-00352,Solmar Fitness,Greta,Claes,greta.claes@solmar-fitness.example,+31385550198,Industrieweg,68a,3575 HG,Breda,NL,true,2019-09-21,Retail
+C-00353,Norling Bakery,Rosa,Keller,rosa.keller@norling-bakery.example,+31205550105,Lindenlaan,11a,6188 ZS,Deventer,NL,true,2019-06-25,Retail
+C-00354,Rinling Bookshop,Lotte,Neumann,lotte.neumann@rinling-bookshop.example,+32165550145,Brugstraat,167,2906,Gent,BE,true,2023-08-20,Retail
+C-00355,Halven Bakery,Rosa,van Dam,rosa.vandam@halven-bakery.example,+31205550135,Industrieweg,40a,7474 DG,Leiden,NL,false,2019-04-06,Public sector
+C-00356,Rinling Cycles,Olga,de Boer,olga.deboer@rinling-cycles.example,+31765550193,Industrieweg,28,9259 NL,Arnhem,NL,true,2024-10-25,Retail
+C-00357,Mardor Cycles,Lukas,Eriksen,lukas.eriksen@mardor-cycles.example,+31765550173,Lindenlaan,39b,5130 VN,Leiden,NL,false,2020-02-02,Public sector
+C-00358,Marhof Bakery,Ute,Kramer,ute.kramer@marhof-bakery.example,+31305550191,Industrieweg,121,5035 XD,Breda,NL,false,2019-01-01,Retail
+C-00359,Tarberg Garden Centre,Hanna,Claes,hanna.claes@tarberg-garden-centre.example,+31765550106,Dorpsstraat,9,5631 DP,Utrecht,NL,false,2020-05-25,Retail
+C-00360,Halven Bookshop,Nora,Aalbers,nora.aalbers@halven-bookshop.example,+493515550185,Bergstraße,133,99809,Erfurt,DE,false,2023-10-20,Retail
+C-00361,Rinberg Hotel,Jan,Neumann,jan.neumann@rinberg-hotel.example,+31305550144,Industrieweg,137,2843 HN,Arnhem,NL,false,2017-06-04,Wholesale
+C-00362,Kelven Dental Practice,Victor,Thijssen,victor.thijssen@kelven-dental-practice.example,+493415550136,Bergstraße,125b,06087,Halle,DE,true,2015-12-05,Public sector
+C-00363,Tarmar Print Shop,Tessa,Peeters,tessa.peeters@tarmar-print-shop.example,+31305550179,Parkweg,147,6806 GR,Utrecht,NL,false,2021-07-17,Retail
+C-00364,Corstra Fitness,Lotte,Schulz,lotte.schulz@corstra-fitness.example,+493415550127,Gartenweg,61,99623,Erfurt,DE,false,2019-03-12,Wholesale
+C-00365,Norkamp Dental Practice,Wendy,Aalbers,wendy.aalbers@norkamp-dental-practice.example,+32165550131,Kerkplein,176,8070,Gent,BE,true,2023-09-25,Public sector
+C-00366,Fenwick Hotel,Sophie,van Dam,sophie.vandam@fenwick-hotel.example,+49305550183,Lindenallee,109,28054,Bremen,DE,true,2016-11-12,Hospitality
+C-00367,Garstra Bakery,Marie,Wagner,marie.wagner@garstra-bakery.example,+31385550107,Nieuwstraat,35,6686 BV,Zwolle,NL,false,2024-07-01,Public sector
+C-00368,Rinhof Fitness,Pieter,Maes,pieter.maes@rinhof-fitness.example,+49305550190,Bahnhofstraße,108,04948,Leipzig,DE,false,2016-05-27,Retail
+C-00369,Tarmont Hotel,Nora,Quist,nora.quist@tarmont-hotel.example,+49305550166,Bergstraße,163b,99889,Erfurt,DE,true,2018-06-18,Wholesale
+C-00370,Fenkamp Catering,Sven,Jansen,sven.jansen@fenkamp-catering.example,+31305550152,Havenkade,180,9573 DG,Amersfoort,NL,true,2022-02-13,Hospitality
+C-00371,Dalhof Bookshop,Daan,Hofman,daan.hofman@dalhof-bookshop.example,+31765550160,Nieuwstraat,170,2510 NH,Leiden,NL,false,2020-04-19,Public sector
+C-00372,Dalven Bakery,Wendy,Zijlstra,wendy.zijlstra@dalven-bakery.example,+493415550161,Mühlenweg,17b,06296,Halle,DE,true,2016-06-13,Retail
+C-00373,Valkamp Print Shop,Wendy,Neumann,wendy.neumann@valkamp-print-shop.example,+31305550121,Nieuwstraat,174,5545 LK,Zwolle,NL,false,2020-09-14,Hospitality
+C-00374,Halstra Bookshop,Rosa,Ivens,rosa.ivens@halstra-bookshop.example,+49405550199,Bergstraße,94,04189,Leipzig,DE,true,2023-02-27,Retail
+C-00375,Marling Pharmacy,Finn,Ivens,finn.ivens@marling-pharmacy.example,+493515550120,Bergstraße,25,06914,Halle,DE,false,2017-03-05,Public sector
+C-00376,Zankamp Cycles,Jonas,Groen,jonas.groen@zankamp-cycles.example,+31765550110,Industrieweg,128,6339 VZ,Deventer,NL,true,2024-07-10,Hospitality
+C-00377,Lomhof Cycles,Sophie,Eriksen,sophie.eriksen@lomhof-cycles.example,+31205550127,Parkweg,139,3396 PL,Utrecht,NL,true,2017-02-09,Wholesale
+C-00378,Fenwick Florist,Olga,Maes,olga.maes@fenwick-florist.example,+493515550117,Schulstraße,11a,04010,Leipzig,DE,true,2016-05-26,Retail
+C-00379,Kelberg Pharmacy,Lotte,Thijssen,lotte.thijssen@kelberg-pharmacy.example,+3225550185,Veldstraat,155,2771,Gent,BE,false,2022-06-02,Hospitality
+C-00380,Weswick Bookshop,Karin,Fischer,karin.fischer@weswick-bookshop.example,+31305550171,Nieuwstraat,129,9817 CL,Utrecht,NL,true,2024-08-27,Public sector
+C-00381,Marwick Garden Centre,Timo,Brandt,timo.brandt@marwick-garden-centre.example,+3225550194,Kerkplein,176,1596,Leuven,BE,false,2021-10-15,Hospitality
+C-00382,Corwick Opticians,Rosa,Neumann,rosa.neumann@corwick-opticians.example,+31765550108,Parkweg,142,1970 VK,Breda,NL,true,2020-05-09,Retail
+C-00383,Belstra Fitness,Victor,Groen,victor.groen@belstra-fitness.example,+31385550139,Dorpsstraat,90,8849 GM,Zwolle,NL,true,2015-07-06,Hospitality
+C-00384,Dalven Fitness,Jonas,Aalbers,jonas.aalbers@dalven-fitness.example,+49305550132,Bahnhofstraße,56a,28651,Bremen,DE,true,2019-08-27,Wholesale
+C-00385,Belmar Dental Practice,Lena,van Dam,lena.vandam@belmar-dental-practice.example,+49405550120,Bahnhofstraße,150a,34232,Kassel,DE,true,2020-06-22,Wholesale
+C-00386,Lomhof Fitness,Finn,Brandt,finn.brandt@lomhof-fitness.example,+49305550163,Mühlenweg,10,01958,Dresden,DE,true,2020-02-23,Hospitality
+C-00387,Markamp Pharmacy,Olga,Ulrich,olga.ulrich@markamp-pharmacy.example,+31385550174,Parkweg,33a,3347 RN,Breda,NL,true,2017-09-18,Retail
+C-00388,Halkamp Print Shop,Ruben,Keller,ruben.keller@halkamp-print-shop.example,+3295550179,Kerkplein,19,9950,Hasselt,BE,true,2017-09-04,Retail
+C-00389,Valstra Dental Practice,Felix,Vermeer,felix.vermeer@valstra-dental-practice.example,+31205550162,Kerkstraat,9,2792 RE,Amersfoort,NL,true,2019-01-04,Public sector
+C-00390,Tarven Fitness,Eva,Ivens,eva.ivens@tarven-fitness.example,+31305550166,Kerkstraat,112,9858 XZ,Amersfoort,NL,true,2016-03-05,Public sector
+C-00391,Garwick Florist,Hanna,van der Linden,hanna.vanderlinden@garwick-florist.example,+493415550163,Lindenallee,54,28864,Bremen,DE,false,2016-10-11,Wholesale
+C-00392,Lommont Hotel,Hanna,Lindqvist,hanna.lindqvist@lommont-hotel.example,+49305550181,Hauptstraße,111,06623,Halle,DE,true,2023-08-08,Hospitality
+C-00393,Norwick Print Shop,Karin,Keller,karin.keller@norwick-print-shop.example,+31385550181,Havenkade,176,7446 ED,Utrecht,NL,true,2016-10-24,Retail
+C-00394,Daldor Garden Centre,Karin,Groen,karin.groen@daldor-garden-centre.example,+31765550127,Industrieweg,13,9763 LD,Leiden,NL,true,2020-07-04,Wholesale
+C-00395,Corling Opticians,Pieter,Lindqvist,pieter.lindqvist@corling-opticians.example,+31385550106,Havenkade,91,2897 VE,Deventer,NL,false,2022-03-13,Hospitality
+C-00396,Tarhof Fitness,Finn,Eriksen,finn.eriksen@tarhof-fitness.example,+49305550143,Mühlenweg,167,04803,Leipzig,DE,false,2016-01-18,Public sector
+C-00397,Solmont Dental Practice,Finn,de Boer,finn.deboer@solmont-dental-practice.example,+49305550168,Mühlenweg,84,01995,Dresden,DE,false,2022-06-14,Wholesale
+C-00398,Valberg Pharmacy,Mila,Hartmann,mila.hartmann@valberg-pharmacy.example,+31305550177,Dorpsstraat,27,8953 JT,Arnhem,NL,false,2015-01-17,Wholesale
+C-00399,Solmont Florist,Oskar,Oosterhuis,oskar.oosterhuis@solmont-florist.example,+31385550172,Dorpsstraat,171a,1731 BR,Breda,NL,false,2021-07-16,Wholesale
+C-00400,Pelmar Dental Practice,Jonas,Lindqvist,jonas.lindqvist@pelmar-dental-practice.example,+31205550117,Lindenlaan,157a,1832 TT,Breda,NL,false,2019-12-25,Public sector
+C-00401,Rinmont Dental Practice,Bram,Brandt,bram.brandt@rinmont-dental-practice.example,+3225550152,Nieuwpoortlaan,107a,1635,Leuven,BE,false,2015-07-28,Public sector
+C-00402,Pelmar Fitness,Tessa,Lindqvist,tessa.lindqvist@pelmar-fitness.example,+49405550125,Bergstraße,67a,04294,Leipzig,DE,true,2018-01-14,Retail
+C-00403,Corkamp Bookshop,Daan,Groen,daan.groen@corkamp-bookshop.example,+493415550108,Schulstraße,40,28971,Bremen,DE,true,2018-10-28,Hospitality
+C-00404,Garhof Bakery,Pieter,Schulz,pieter.schulz@garhof-bakery.example,+31305550170,Dorpsstraat,90b,8494 BK,Zwolle,NL,true,2017-02-25,Public sector
+C-00405,Dalwick Cycles,Emil,Smits,emil.smits@dalwick-cycles.example,+3295550159,Brugstraat,106a,1454,Hasselt,BE,false,2024-05-13,Hospitality
+C-00406,Belven Print Shop,Timo,Oosterhuis,timo.oosterhuis@belven-print-shop.example,+49405550175,Lindenallee,24,06583,Halle,DE,true,2017-05-24,Wholesale
+C-00407,Markamp Opticians,Pieter,Aalbers,pieter.aalbers@markamp-opticians.example,+31305550190,Nieuwstraat,52,5601 SL,Zwolle,NL,false,2022-01-28,Retail
+C-00408,Pelberg Pharmacy,Greta,Zijlstra,greta.zijlstra@pelberg-pharmacy.example,+31205550196,Nieuwstraat,18,4656 HA,Deventer,NL,true,2018-05-24,Retail
+C-00409,Corven Bakery,Karin,Ulrich,karin.ulrich@corven-bakery.example,+493415550116,Gartenweg,110,99470,Erfurt,DE,false,2022-12-23,Public sector
+C-00410,Rinhof Catering,Lotte,Kramer,lotte.kramer@rinhof-catering.example,+493415550192,Schulstraße,10,04673,Leipzig,DE,true,2021-07-05,Public sector
+C-00411,Zanmont Cycles,Marie,Groen,marie.groen@zanmont-cycles.example,+493515550118,Bahnhofstraße,53,06618,Halle,DE,false,2015-02-01,Public sector
+C-00412,Kelmar Garden Centre,Lena,Schulz,lena.schulz@kelmar-garden-centre.example,+493515550159,Gartenweg,177b,06494,Halle,DE,false,2022-05-17,Public sector
+C-00413,Rinhof Bookshop,Bram,Groen,bram.groen@rinhof-bookshop.example,+31205550111,Nieuwstraat,82,2544 KM,Deventer,NL,false,2021-05-12,Retail
+C-00414,Kelmar Cycles,Yara,Richter,yara.richter@kelmar-cycles.example,+31205550105,Parkweg,51,4243 GX,Utrecht,NL,true,2021-09-22,Wholesale
+C-00415,Corberg Dental Practice,Niels,Zijlstra,niels.zijlstra@corberg-dental-practice.example,+31305550113,Dorpsstraat,46,7912 ZV,Utrecht,NL,false,2017-07-14,Wholesale
+C-00416,Belhof Dental Practice,Wendy,Eriksen,wendy.eriksen@belhof-dental-practice.example,+49405550184,Hauptstraße,156,28857,Bremen,DE,false,2017-12-25,Wholesale
+C-00417,Corven Pharmacy,Lena,Vermeer,lena.vermeer@corven-pharmacy.example,+49405550115,Gartenweg,34,28005,Bremen,DE,false,2023-02-16,Public sector
+C-00418,Corberg Hotel,Ute,Thijssen,ute.thijssen@corberg-hotel.example,+31765550135,Molenweg,138a,4977 CM,Utrecht,NL,true,2023-09-16,Retail
+C-00419,Valberg Opticians,Lukas,Brandt,lukas.brandt@valberg-opticians.example,+493415550180,Lindenallee,174b,04078,Leipzig,DE,true,2021-05-08,Retail
+C-00420,Zanven Dental Practice,Oskar,de Boer,oskar.deboer@zanven-dental-practice.example,+493415550185,Bahnhofstraße,170a,01135,Dresden,DE,true,2023-01-05,Hospitality
+C-00421,Kelwick Dental Practice,Sven,de Boer,sven.deboer@kelwick-dental-practice.example,+49405550101,Bergstraße,100a,01612,Dresden,DE,true,2016-05-28,Retail
+C-00422,Weskamp Opticians,Hanna,Quist,hanna.quist@weskamp-opticians.example,+493415550131,Hauptstraße,62,04293,Leipzig,DE,true,2023-08-22,Public sector
+C-00423,Rinmar Fitness,Ruben,Vermeer,ruben.vermeer@rinmar-fitness.example,+31385550195,Havenkade,24b,3195 DK,Amersfoort,NL,false,2020-02-14,Wholesale
+C-00424,Corstra Catering,Sophie,Dekker,sophie.dekker@corstra-catering.example,+31765550165,Lindenlaan,174,7474 CC,Breda,NL,false,2024-04-23,Retail
+C-00425,Kelhof Print Shop,Sven,Jansen,sven.jansen@kelhof-print-shop.example,+31205550156,Industrieweg,18,3496 TD,Zwolle,NL,false,2016-07-25,Wholesale
+C-00426,Belberg Fitness,Olga,Vermeer,olga.vermeer@belberg-fitness.example,+31205550189,Molenweg,108b,3502 PM,Deventer,NL,false,2024-05-24,Public sector
+C-00427,Gardor Fitness,Bram,Quist,bram.quist@gardor-fitness.example,+31305550103,Industrieweg,41,6005 ML,Zwolle,NL,true,2021-05-15,Hospitality
+C-00428,Belling Bookshop,Niels,Lindqvist,niels.lindqvist@belling-bookshop.example,+31765550130,Dorpsstraat,87,5555 BL,Breda,NL,false,2022-12-23,Hospitality
+C-00429,Tardor Fitness,Anna,Ivens,anna.ivens@tardor-fitness.example,+31385550119,Parkweg,17b,9045 BA,Arnhem,NL,false,2016-03-01,Retail
+C-00430,Rinhof Hotel,Victor,Oosterhuis,victor.oosterhuis@rinhof-hotel.example,+31205550139,Dorpsstraat,110a,4161 GB,Utrecht,NL,true,2021-12-27,Retail
+C-00431,Fenstra Fitness,Victor,Smits,victor.smits@fenstra-fitness.example,+493515550133,Schulstraße,114,01572,Dresden,DE,true,2024-09-23,Public sector
+C-00432,Valkamp Florist,Yara,Hartmann,yara.hartmann@valkamp-florist.example,+31385550184,Industrieweg,23,2276 LX,Utrecht,NL,false,2019-07-23,Public sector
+C-00433,Fenberg Bookshop,Nora,Jansen,nora.jansen@fenberg-bookshop.example,+31385550129,Dorpsstraat,21b,7296 TR,Zwolle,NL,true,2018-07-07,Wholesale
+C-00434,Marhof Florist,Pieter,Quist,pieter.quist@marhof-florist.example,+31205550169,Havenkade,49,9434 LD,Amersfoort,NL,true,2021-12-26,Hospitality
+C-00435,Lomven Garden Centre,Eva,Hartmann,eva.hartmann@lomven-garden-centre.example,+31765550170,Kerkstraat,25,7865 DN,Zwolle,NL,false,2019-09-16,Public sector
+C-00436,Rinstra Bookshop,Bram,Oosterhuis,bram.oosterhuis@rinstra-bookshop.example,+31305550199,Lindenlaan,55,5705 RK,Utrecht,NL,false,2020-07-20,Hospitality
+C-00437,Kelkamp Print Shop,Carla,Vermeer,carla.vermeer@kelkamp-print-shop.example,+31205550151,Parkweg,125,8317 SD,Amersfoort,NL,false,2021-01-08,Public sector
+C-00438,Norkamp Print Shop,Iris,Zijlstra,iris.zijlstra@norkamp-print-shop.example,+31205550115,Nieuwstraat,15,6409 TV,Utrecht,NL,true,2020-09-07,Wholesale
+C-00439,Corwick Pharmacy,Lars,de Boer,lars.deboer@corwick-pharmacy.example,+31385550189,Nieuwstraat,143,6720 CD,Leiden,NL,false,2019-03-16,Wholesale
+C-00440,Cormar Pharmacy,Felix,Ulrich,felix.ulrich@cormar-pharmacy.example,+31765550172,Industrieweg,14b,7931 LZ,Breda,NL,false,2022-10-18,Hospitality
+C-00441,Fenkamp Dental Practice,Anna,Smits,anna.smits@fenkamp-dental-practice.example,+3295550130,Brugstraat,19a,7169,Leuven,BE,false,2015-04-25,Wholesale
+C-00442,Pelling Opticians,Emil,Vermeer,emil.vermeer@pelling-opticians.example,+31305550146,Havenkade,40,7612 DH,Leiden,NL,true,2023-01-05,Wholesale
+C-00443,Garkamp Bookshop,Anna,Dekker,anna.dekker@garkamp-bookshop.example,+49405550158,Mühlenweg,95b,06010,Halle,DE,false,2018-11-20,Public sector
+C-00444,Garstra Print Shop,Anna,Hofman,anna.hofman@garstra-print-shop.example,+31305550171,Kerkstraat,85a,7924 MH,Utrecht,NL,true,2019-10-12,Wholesale
+C-00445,Soldor Hotel,Iris,Lindqvist,iris.lindqvist@soldor-hotel.example,+493515550183,Hauptstraße,12,99866,Erfurt,DE,false,2020-11-04,Hospitality
+C-00446,Zanwick Bookshop,Victor,Maes,victor.maes@zanwick-bookshop.example,+3295550194,Nieuwpoortlaan,168,7954,Hasselt,BE,false,2019-01-03,Public sector
+C-00447,Valmar Opticians,Pieter,Keller,pieter.keller@valmar-opticians.example,+31205550113,Kerkstraat,120b,4148 SP,Amersfoort,NL,true,2021-01-18,Hospitality
+C-00448,Belberg Print Shop,Timo,Keller,timo.keller@belberg-print-shop.example,+49305550148,Schulstraße,129b,34635,Kassel,DE,true,2022-05-19,Hospitality
+C-00449,Solmont Pharmacy,Pieter,Kramer,pieter.kramer@solmont-pharmacy.example,+31765550178,Molenweg,91b,7959 AR,Amersfoort,NL,false,2021-10-16,Hospitality
+C-00450,Markamp Bookshop,Emil,Maes,emil.maes@markamp-bookshop.example,+49405550175,Lindenallee,105,04200,Leipzig,DE,false,2021-10-19,Retail
+C-00451,Garwick Pharmacy,Tessa,Hartmann,tessa.hartmann@garwick-pharmacy.example,+31205550190,Dorpsstraat,27b,6514 RG,Amersfoort,NL,false,2024-12-04,Hospitality
+C-00452,Garling Bookshop,Felix,van der Linden,felix.vanderlinden@garling-bookshop.example,+31305550137,Dorpsstraat,57,2570 HE,Breda,NL,true,2023-02-21,Public sector
+C-00453,Lomberg Pharmacy,Emil,Hartmann,emil.hartmann@lomberg-pharmacy.example,+31385550149,Parkweg,70,3987 AK,Leiden,NL,false,2018-05-05,Wholesale
+C-00454,Solkamp Bookshop,Jan,Ulrich,jan.ulrich@solkamp-bookshop.example,+31385550101,Molenweg,125,7696 HC,Deventer,NL,true,2016-10-06,Public sector
+C-00455,Pelberg Catering,Lars,Aalbers,lars.aalbers@pelberg-catering.example,+31205550190,Lindenlaan,44,2538 GP,Breda,NL,true,2016-12-11,Wholesale
+C-00456,Dalmont Dental Practice,Finn,Maes,finn.maes@dalmont-dental-practice.example,+31385550180,Kerkstraat,32,2526 CX,Amersfoort,NL,false,2022-09-09,Wholesale
+C-00457,Rinmar Florist,Daan,van der Linden,daan.vanderlinden@rinmar-florist.example,+31765550145,Nieuwstraat,104,3690 RM,Deventer,NL,false,2021-02-08,Hospitality
+C-00458,Ostwick Florist,Eva,Zijlstra,eva.zijlstra@ostwick-florist.example,+31305550129,Kerkstraat,167,4988 TE,Deventer,NL,false,2024-08-03,Hospitality
+C-00459,Halling Catering,Ruben,Neumann,ruben.neumann@halling-catering.example,+31205550184,Dorpsstraat,109,5013 GD,Arnhem,NL,true,2017-09-17,Public sector
+C-00460,Norling Hotel,Rosa,Smits,rosa.smits@norling-hotel.example,+31305550184,Parkweg,75a,7040 KA,Leiden,NL,true,2017-09-26,Hospitality
+C-00461,Tarkamp Dental Practice,Wendy,Jansen,wendy.jansen@tarkamp-dental-practice.example,+493515550184,Bahnhofstraße,74b,06781,Halle,DE,true,2021-06-23,Hospitality
+C-00462,Pelhof Bookshop,Ute,Ivens,ute.ivens@pelhof-bookshop.example,+3225550166,Kerkplein,77,2048,Leuven,BE,true,2020-08-15,Retail
+C-00463,Solmar Print Shop,Emil,Quist,emil.quist@solmar-print-shop.example,+31205550114,Havenkade,101,3958 MZ,Deventer,NL,true,2016-09-24,Retail
+C-00464,Rinling Print Shop,Hugo,Fischer,hugo.fischer@rinling-print-shop.example,+49305550180,Bergstraße,87a,34204,Kassel,DE,true,2023-08-17,Retail
+C-00465,Tarstra Opticians,Olga,Maes,olga.maes@tarstra-opticians.example,+31385550138,Kerkstraat,54b,3824 LJ,Zwolle,NL,false,2015-06-11,Public sector
+C-00466,Weskamp Cycles,Pieter,Jansen,pieter.jansen@weskamp-cycles.example,+31385550180,Havenkade,52a,8858 MJ,Deventer,NL,true,2017-08-27,Retail
+C-00467,Corhof Cycles,Nora,Smits,nora.smits@corhof-cycles.example,+31765550174,Industrieweg,35,5517 HS,Arnhem,NL,true,2024-07-21,Retail
+C-00468,Garling Pharmacy,Sophie,Vermeer,sophie.vermeer@garling-pharmacy.example,+31205550125,Parkweg,81b,2476 JP,Arnhem,NL,false,2021-03-11,Hospitality
+C-00469,Kelhof Bookshop,Nora,Dekker,nora.dekker@kelhof-bookshop.example,+32165550177,Brugstraat,50b,9462,Mechelen,BE,true,2022-02-16,Public sector
+C-00470,Tarhof Bakery,Sven,Peeters,sven.peeters@tarhof-bakery.example,+32165550165,Veldstraat,43,4333,Hasselt,BE,false,2023-12-11,Hospitality
+C-00471,Norstra Cycles,Sophie,Schulz,sophie.schulz@norstra-cycles.example,+3295550159,Nieuwpoortlaan,31a,4249,Gent,BE,false,2022-08-19,Hospitality
+C-00472,Marmar Cycles,Sven,Lindqvist,sven.lindqvist@marmar-cycles.example,+493415550199,Hauptstraße,164a,28669,Bremen,DE,true,2023-01-16,Hospitality
+C-00473,Corwick Fitness,Felix,Groen,felix.groen@corwick-fitness.example,+49305550163,Bergstraße,29b,04172,Leipzig,DE,true,2020-04-04,Public sector
+C-00474,Garmar Dental Practice,Lars,van der Linden,lars.vanderlinden@garmar-dental-practice.example,+3295550195,Stationsstraat,175,4328,Gent,BE,true,2015-11-23,Public sector
+C-00475,Peldor Print Shop,Finn,Smits,finn.smits@peldor-print-shop.example,+49305550133,Hauptstraße,53,34458,Kassel,DE,false,2018-08-15,Public sector
+C-00476,Ostkamp Garden Centre,Jonas,Thijssen,jonas.thijssen@ostkamp-garden-centre.example,+31765550126,Parkweg,40,9680 RK,Amersfoort,NL,false,2024-09-25,Public sector
+C-00477,Nordor Pharmacy,Greta,Claes,greta.claes@nordor-pharmacy.example,+49405550186,Bahnhofstraße,158,06179,Halle,DE,false,2017-04-24,Wholesale
+C-00478,Fenling Fitness,Timo,Quist,timo.quist@fenling-fitness.example,+31205550153,Dorpsstraat,149,9401 SE,Amersfoort,NL,false,2021-12-09,Retail
+C-00479,Mardor Hotel,Yara,Claes,yara.claes@mardor-hotel.example,+49405550148,Schulstraße,172a,01974,Dresden,DE,false,2017-04-08,Hospitality
+C-00480,Kelven Fitness,Karin,Kramer,karin.kramer@kelven-fitness.example,+31305550140,Lindenlaan,90,9406 MR,Breda,NL,true,2021-11-28,Hospitality
+C-00481,Pelstra Bookshop,Hugo,Wagner,hugo.wagner@pelstra-bookshop.example,+493515550132,Hauptstraße,90,04257,Leipzig,DE,true,2018-01-11,Public sector
+C-00482,Garhof Garden Centre,Mila,Thijssen,mila.thijssen@garhof-garden-centre.example,+31765550143,Nieuwstraat,117,9245 MA,Utrecht,NL,false,2023-02-02,Wholesale
+C-00483,Soldor Cycles,Lukas,Claes,lukas.claes@soldor-cycles.example,+49305550127,Bahnhofstraße,165,28923,Bremen,DE,true,2018-12-02,Wholesale
+C-00484,Rinwick Pharmacy,Lena,Schulz,lena.schulz@rinwick-pharmacy.example,+49405550196,Lindenallee,116,04763,Leipzig,DE,true,2024-04-21,Wholesale
+C-00485,Rindor Print Shop,Greta,Schulz,greta.schulz@rindor-print-shop.example,+31205550105,Lindenlaan,131,1916 LH,Leiden,NL,false,2018-07-12,Hospitality
+C-00486,Solhof Hotel,Felix,Vermeer,felix.vermeer@solhof-hotel.example,+31305550167,Molenweg,68,7217 GX,Deventer,NL,true,2021-10-15,Public sector
+C-00487,Norberg Bookshop,Lotte,Richter,lotte.richter@norberg-bookshop.example,+31205550137,Dorpsstraat,48b,9218 CJ,Zwolle,NL,true,2022-09-22,Wholesale
+C-00488,Corling Catering,Bram,Schulz,bram.schulz@corling-catering.example,+31765550130,Havenkade,120,9940 JR,Utrecht,NL,false,2024-10-14,Hospitality
+C-00489,Corkamp Bakery,Victor,Richter,victor.richter@corkamp-bakery.example,+32165550136,Veldstraat,66,1521,Hasselt,BE,true,2021-04-27,Retail
+C-00490,Solven Pharmacy,Felix,Oosterhuis,felix.oosterhuis@solven-pharmacy.example,+49305550186,Hauptstraße,157a,01502,Dresden,DE,true,2015-06-01,Public sector
+C-00491,Lomhof Dental Practice,Victor,Brandt,victor.brandt@lomhof-dental-practice.example,+49305550197,Gartenweg,61,34026,Kassel,DE,false,2018-05-07,Public sector
+C-00492,Rindor Hotel,Timo,Aalbers,timo.aalbers@rindor-hotel.example,+31205550168,Parkweg,49,2699 PG,Deventer,NL,true,2017-10-08,Retail
+C-00493,Marling Florist,Rosa,de Boer,rosa.deboer@marling-florist.example,+31385550153,Industrieweg,10,6381 LG,Breda,NL,false,2017-02-15,Hospitality
+C-00494,Lomdor Opticians,Daan,Eriksen,daan.eriksen@lomdor-opticians.example,+31205550125,Kerkstraat,94,8031 ZZ,Leiden,NL,true,2020-04-09,Public sector
+C-00495,Belstra Pharmacy,Oskar,Fischer,oskar.fischer@belstra-pharmacy.example,+3295550163,Stationsstraat,13,7871,Gent,BE,false,2018-01-14,Public sector
+C-00496,Norwick Cycles,Tessa,de Boer,tessa.deboer@norwick-cycles.example,+31205550194,Industrieweg,36b,8714 GN,Arnhem,NL,true,2017-05-22,Retail
+C-00497,Nordor Opticians,Greta,Quist,greta.quist@nordor-opticians.example,+31385550146,Dorpsstraat,24,4856 RT,Arnhem,NL,false,2022-03-14,Hospitality
+C-00498,Wesven Garden Centre,Lukas,Smits,lukas.smits@wesven-garden-centre.example,+49405550101,Mühlenweg,165a,01482,Dresden,DE,false,2024-05-07,Public sector
+C-00499,Cordor Pharmacy,Nora,Claes,nora.claes@cordor-pharmacy.example,+31205550108,Havenkade,28,9504 CZ,Breda,NL,false,2016-04-21,Hospitality
+C-00500,Kelstra Fitness,Sophie,Aalbers,sophie.aalbers@kelstra-fitness.example,+31205550132,Parkweg,60,2921 MH,Zwolle,NL,false,2020-02-26,Public sector

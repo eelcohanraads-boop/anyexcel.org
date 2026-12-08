@@ -1,0 +1,13 @@
+facility,period,waste_lb,recycled_lb,hazardous_lb,water_gal,discharge_gal,treatment,basis,hauler
+Marwick Textiles Greenville,Jan-25,17440,10192,168,262900,236600,recycling,estimate,Piedmont Hauling Co
+Marwick Textiles Greenville,Feb-25,29870,12356,168,243600,219200,incineration with energy recovery,estimate,Piedmont Hauling Co
+Marwick Textiles Greenville,Mar-25,18910,9751,193,305600,275000,incineration with energy recovery,estimate,Piedmont Hauling Co
+Marwick Textiles Greenville,Apr-25,17920,8960,352,247000,222300,recycling,weighbridge,Piedmont Hauling Co
+Marwick Textiles Greenville,May-25,19940,8918,156,223700,201300,recycling,invoice,Piedmont Hauling Co
+Marwick Textiles Greenville,Jun-25,15080,6852,242,254600,229100,incineration with energy recovery,weighbridge,Piedmont Hauling Co
+Marwick Textiles Greenville,Jul-25,19980,9140,232,370600,333500,incineration with energy recovery,estimate,Piedmont Hauling Co
+Marwick Textiles Greenville,Aug-25,24520,9731,316,317000,285300,incineration with energy recovery,invoice,Piedmont Hauling Co
+Marwick Textiles Greenville,Sep-25,20300,7576,167,383100,344700,incineration with energy recovery,weighbridge,Piedmont Hauling Co
+Marwick Textiles Greenville,Oct-25,17850,6281,221,283200,254800,recycling,estimate,Piedmont Hauling Co
+Marwick Textiles Greenville,Nov-25,28290,12920,200,344400,309900,incineration with energy recovery,weighbridge,Piedmont Hauling Co
+Marwick Textiles Greenville,Dec-25,28060,10679,137,371300,334100,recycling,invoice,Piedmont Hauling Co

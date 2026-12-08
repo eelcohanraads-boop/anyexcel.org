@@ -1,0 +1,26 @@
+emp_id,last_name,first_name,dob,hired,department,title,fte,contract,monthly_gross,car,email
+000412,van der Linden,Nora,1990-11-06,2019-04-01,SITE OPERATIONS,Leerling timmerman,60%,P,1410.00,TRUE,nora.vanderlinden@terhorst-bouw.example
+000429,Zijlstra,Pieter,1976-04-24,2013-12-01,PLANNING,Calculator,80%,P,3160.00,FALSE,pieter.zijlstra@terhorst-bouw.example
+000446,Neumann,Yara,1968-11-08,2017-07-01,OFFICE,Administratief medewerker,100%,P,4150.00,FALSE,yara.neumann@terhorst-bouw.example
+000463,Claes,Anna,1994-01-27,2016-11-01,SITE OPERATIONS,Leerling timmerman,100%,P,4950.00,FALSE,anna.claes@terhorst-bouw.example
+000480,Jansen,Karin,2003-02-07,2016-04-01,WAREHOUSE,Magazijnmedewerker,80%,P,2920.00,FALSE,karin.jansen@terhorst-bouw.example
+000497,Hartmann,Felix,2003-02-19,2011-09-01,SITE OPERATIONS,Uitvoerder,60%,P,1560.00,FALSE,felix.hartmann@terhorst-bouw.example
+000514,Peeters,Greta,1968-01-17,2008-11-01,WAREHOUSE,Magazijnmedewerker,80%,P,4120.00,FALSE,greta.peeters@terhorst-bouw.example
+000531,Ivens,Lukas,1996-04-22,2017-02-01,OFFICE,Administratief medewerker,80%,P,3840.00,FALSE,lukas.ivens@terhorst-bouw.example
+000548,de Boer,Iris,1972-06-13,2025-04-01,OFFICE,Boekhouder,80%,F,2640.00,FALSE,iris.deboer@terhorst-bouw.example
+000565,Lindqvist,Felix,1998-06-25,2022-01-01,SITE OPERATIONS,Uitvoerder,100%,P,3250.00,FALSE,felix.lindqvist@terhorst-bouw.example
+000582,Smits,Bram,1981-11-25,2018-01-01,PLANNING,Calculator,80%,F,2280.00,FALSE,bram.smits@terhorst-bouw.example
+000599,Hofman,Ute,1993-08-05,2020-04-01,PLANNING,Calculator,80%,P,2200.00,FALSE,ute.hofman@terhorst-bouw.example
+000616,Jansen,Lena,1982-12-08,2014-11-01,SITE OPERATIONS,Metselaar,50%,F,1925.00,TRUE,lena.jansen@terhorst-bouw.example
+000633,Claes,Yara,1999-01-21,2016-01-01,PLANNING,Werkvoorbereider,100%,P,3050.00,FALSE,yara.claes@terhorst-bouw.example
+000650,van Dam,Daan,1984-10-05,2014-07-01,WAREHOUSE,Magazijnmedewerker,100%,F,4250.00,FALSE,daan.vandam@terhorst-bouw.example
+000667,Vermeer,Sophie,1993-04-19,2022-11-01,OFFICE,Administratief medewerker,100%,F,4050.00,FALSE,sophie.vermeer@terhorst-bouw.example
+000684,Wagner,Timo,1989-11-04,2010-04-01,SITE OPERATIONS,Timmerman,100%,P,4450.00,FALSE,timo.wagner@terhorst-bouw.example
+000701,Neumann,Daan,1984-02-23,2018-08-01,SITE OPERATIONS,Metselaar,60%,P,2880.00,TRUE,daan.neumann@terhorst-bouw.example
+000718,Hartmann,Eva,1968-07-08,2009-02-01,SITE OPERATIONS,Metselaar,100%,F,4300.00,FALSE,eva.hartmann@terhorst-bouw.example
+000735,Fischer,Jan,2001-12-10,2023-03-01,SITE OPERATIONS,Timmerman,100%,P,3900.00,FALSE,jan.fischer@terhorst-bouw.example
+000752,Groen,Felix,1983-10-10,2025-12-01,OFFICE,Boekhouder,80%,P,2840.00,FALSE,felix.groen@terhorst-bouw.example
+000769,Quist,Daan,1965-09-24,2015-04-01,SITE OPERATIONS,Metselaar,100%,P,4350.00,TRUE,daan.quist@terhorst-bouw.example
+000786,Peeters,Wendy,1966-07-07,2010-10-01,SITE OPERATIONS,Leerling timmerman,80%,F,3360.00,FALSE,wendy.peeters@terhorst-bouw.example
+000803,Jansen,Mila,2002-04-16,2016-09-01,SITE OPERATIONS,Leerling timmerman,100%,P,5150.00,FALSE,mila.jansen@terhorst-bouw.example
+000820,Hartmann,Yara,1990-11-06,2009-08-01,SITE OPERATIONS,Timmerman,100%,P,3700.00,TRUE,yara.hartmann@terhorst-bouw.example

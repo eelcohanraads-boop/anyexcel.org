@@ -1,0 +1,26 @@
+sample_id,date,time,analyte,value,unit,limit,result,incubation_h,analyst,method
+W-2025-0311,03/10/2025,11:11:47 AM,pH,6.77,pH units,9.5,PASS,,U. Brandt,M-101
+W-2025-0311,03/10/2025,11:11:47 AM,Conductivity,834.3,uS/cm,2500,PASS,,U. Brandt,M-104
+W-2025-0311,03/10/2025,11:11:47 AM,Nitrate,38.06,mg/l,50,PASS,,U. Brandt,M-212
+W-2025-0311,03/10/2025,11:11:47 AM,Temperature,51.26,degF,77,PASS,,U. Brandt,M-001
+W-2025-0311,03/10/2025,11:11:47 AM,Total plate count,25,CFU/ml,100,PASS,72.0,U. Brandt,M-330
+W-2025-0312,03/12/2025,10:30:37 AM,pH,7.25,pH units,9.5,PASS,,S. Keller,M-101
+W-2025-0312,03/12/2025,10:30:37 AM,Conductivity,458.4,uS/cm,2500,PASS,,S. Keller,M-104
+W-2025-0312,03/12/2025,10:30:37 AM,Nitrate,27.24,mg/l,50,PASS,,S. Keller,M-212
+W-2025-0312,03/12/2025,10:30:37 AM,Temperature,57.38,degF,77,PASS,,S. Keller,M-001
+W-2025-0312,03/12/2025,10:30:37 AM,Total plate count,89,CFU/ml,100,PASS,72.0,S. Keller,M-330
+W-2025-0313,03/14/2025,10:08:29 AM,pH,7.89,pH units,9.5,PASS,,S. Keller,M-101
+W-2025-0313,03/14/2025,10:08:29 AM,Conductivity,611.8,uS/cm,2500,PASS,,S. Keller,M-104
+W-2025-0313,03/14/2025,10:08:29 AM,Nitrate,43.21,mg/l,50,PASS,,S. Keller,M-212
+W-2025-0313,03/14/2025,10:08:29 AM,Temperature,60.08,degF,77,PASS,,S. Keller,M-001
+W-2025-0313,03/14/2025,10:08:29 AM,Total plate count,117,CFU/ml,100,FAIL,48.0,S. Keller,M-330
+W-2025-0314,03/16/2025,10:13:30 AM,pH,7.36,pH units,9.5,PASS,,U. Brandt,M-101
+W-2025-0314,03/16/2025,10:13:30 AM,Conductivity,856.7,uS/cm,2500,PASS,,U. Brandt,M-104
+W-2025-0314,03/16/2025,10:13:30 AM,Nitrate,36.56,mg/l,50,PASS,,U. Brandt,M-212
+W-2025-0314,03/16/2025,10:13:30 AM,Temperature,55.04,degF,77,PASS,,U. Brandt,M-001
+W-2025-0314,03/16/2025,10:13:30 AM,Total plate count,101,CFU/ml,100,FAIL,48.0,U. Brandt,M-330
+W-2025-0315,03/18/2025,09:46:07 AM,pH,7.56,pH units,9.5,PASS,,S. Keller,M-101
+W-2025-0315,03/18/2025,09:46:07 AM,Conductivity,796.6,uS/cm,2500,PASS,,S. Keller,M-104
+W-2025-0315,03/18/2025,09:46:07 AM,Nitrate,44.64,mg/l,50,PASS,,S. Keller,M-212
+W-2025-0315,03/18/2025,09:46:07 AM,Temperature,52.52,degF,77,PASS,,S. Keller,M-001
+W-2025-0315,03/18/2025,09:46:07 AM,Total plate count,80,CFU/ml,100,PASS,48.0,S. Keller,M-330

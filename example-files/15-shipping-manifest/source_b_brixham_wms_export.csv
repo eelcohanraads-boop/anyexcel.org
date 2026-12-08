@@ -1,0 +1,15 @@
+﻿shipment;pallet;item;description;cartons;units_per_carton;carton_kg;length_mm;width_mm;height_mm;temp_c;dg
+SHP-25-0613;1;BD-1001;Farmhouse cheddar 200 g;22;6;4,45;508;203;203;3,3;false
+SHP-25-0613;1;BD-1002;Farmhouse cheddar 1 kg;22;12;17,74;406;356;102;3,3;false
+SHP-25-0613;1;BD-1010;Blue cheese wedge 150 g;13;6;2,77;406;254;254;3,3;false
+SHP-25-0613;1;BD-1020;Clotted cream 113 g;19;6;6,03;356;254;152;2,2;false
+SHP-25-0613;2;BD-1030;Salted butter 250 g;31;6;18,37;356;305;152;2,2;false
+SHP-25-0613;2;BD-2001;Smoked mackerel pate 115 g;21;24;7,21;406;356;203;2,2;false
+SHP-25-0613;2;BD-2010;Pork pie 140 g;34;12;6,08;508;356;254;3,3;false
+SHP-25-0613;2;BD-3001;Vanilla ice cream 500 ml;37;6;16,1;406;305;152;-17,8;false
+SHP-25-0613;3;BD-3002;Raspberry sorbet 500 ml;9;12;15,79;406;203;102;-17,8;false
+SHP-25-0613;3;BD-3010;Frozen scones, 12 pack;36;12;11,48;457;305;203;-17,8;false
+SHP-25-0613;3;BD-4001;Oat crackers 150 g;14;6;13,65;356;203;102;17,8;false
+SHP-25-0613;3;BD-4002;Apple chutney 300 g;56;6;8,44;508;305;152;17,8;false
+SHP-25-0613;4;BD-4010;Sea salt fudge 120 g;38;24;14,33;457;254;203;17,8;false
+SHP-25-0613;4;BD-9001;Dry ice pellets, 10 kg box;25;12;13,65;305;254;102;-17,8;true

@@ -1,0 +1,15 @@
+name,legal_form,street,house_no,zip,city,country_iso3,vat,iban,contact_first,contact_last,email,phone,terms_days,iso9001,created
+Brenner Verpackung GmbH,GmbH,Bergstraße,51b,04401,Leipzig,DEU,DE999110028,de00fake3919058508,Iris,van Dam,iris.vandam@brenner-verpackung.example,+49 341 555 0100,30,TRUE,06/25/2025
+Haldorf Metaal BV,BV,Lindenlaan,95b,4338 ZK,Utrecht,NLD,NL999489002,nl00fake1759130226,Karin,Ulrich,karin.ulrich@haldorf-metaal.example,+31 76 555 0141,45,TRUE,03/06/2025
+Wessling Druck GmbH,GmbH,Mühlenweg,146,01040,Dresden,DEU,DE999653389,de00fake4604710420,Rosa,Richter,rosa.richter@wessling-druck.example,+49 30 555 0120,60,TRUE,01/02/2025
+Tarnow Verpakkingen NV,NV,Brugstraat,141,4595,Leuven,BEL,BE999033129,be00fake6605891736,Oskar,Fischer,oskar.fischer@tarnow-verpakkingen.example,+32 2 555 0122,30,TRUE,02/20/2025
+Ostkamp Kunststoffen BV,BV,Nieuwstraat,22,2187 AE,Zwolle,NLD,NL999452428,nl00fake9397562293,Eva,Peeters,eva.peeters@ostkamp-kunststoffen.example,+31 30 555 0115,30,TRUE,06/01/2025
+Velden Verpackung GmbH,GmbH,Mühlenweg,125a,99535,Erfurt,DEU,DE999097821,de00fake1942960453,Bram,Ivens,bram.ivens@velden-verpackung.example,+49 30 555 0174,30,TRUE,05/03/2025
+Rijkers Drukwerk BV,BV,Havenkade,27a,3753 CA,Amersfoort,NLD,NL999089873,nl00fake0763853915,Niels,Fischer,niels.fischer@rijkers-drukwerk.example,+31 76 555 0188,30,TRUE,02/28/2025
+Moorland Kunststoffe GmbH,GmbH,Hauptstraße,152b,01752,Dresden,DEU,DE999533373,de00fake3030464294,Daan,Maes,daan.maes@moorland-kunststoffe.example,+49 351 555 0180,60,FALSE,04/07/2025
+Lindhout Verpakkingen BV,BV,Nieuwstraat,3,5769 ZC,Amersfoort,NLD,NL999413310,nl00fake2123195179,Timo,Claes,timo.claes@lindhout-verpakkingen.example,+31 76 555 0128,30,FALSE,05/25/2025
+Steenbeek Kunststoffe GmbH,GmbH,Lindenallee,114,01921,Dresden,DEU,DE999481495,de00fake3930555935,Yara,Brandt,yara.brandt@steenbeek-kunststoffe.example,+49 351 555 0164,14,TRUE,03/14/2025
+Kollwitz Drukwerk NV,NV,Stationsstraat,68,1613,Mechelen,BEL,BE999322429,be00fake3426348759,Karin,Fischer,karin.fischer@kollwitz-drukwerk.example,+32 16 555 0122,14,FALSE,01/03/2025
+Draaijer Verpakkingen BV,BV,Nieuwstraat,86,9889 TD,Zwolle,NLD,NL999843166,nl00fake7535989220,Eva,Ivens,eva.ivens@draaijer-verpakkingen.example,+31 38 555 0130,30,TRUE,04/23/2025
+Meerhof Verpackung GmbH,GmbH,Lindenallee,172,28752,Bremen,DEU,DE999149681,de00fake6803912505,Lukas,Fischer,lukas.fischer@meerhof-verpackung.example,+49 351 555 0119,45,TRUE,02/27/2025
+Zandberg Verpakkingen BV,BV,Industrieweg,64,9556 NZ,Amersfoort,NLD,NL999226914,nl00fake1421667482,Pieter,Zijlstra,pieter.zijlstra@zandberg-verpakkingen.example,+31 30 555 0118,14,FALSE,06/20/2025

@@ -1,0 +1,1 @@
+invoice_no,invoice_date,due_date,customer_code,description,net_amount,vat_code,vat_amount,gross_amount,currency,gl_account

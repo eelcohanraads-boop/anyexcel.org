@@ -1,0 +1,17 @@
+item_code,description,case_size,case_price,currency,vat,valid_from,valid_to,min_cases
+CF-0101,Olive oil extra virgin 500 ml,6,43.50,GBP,0%,2025-01-01,2025-06-30,5
+CF-0104,Balsamic vinegar 250 ml,6,79.80,GBP,0%,2025-01-01,2025-12-31,2
+CF-0107,Sea salt flakes 250 g,12,53.40,GBP,0%,2025-01-01,2025-12-31,5
+CF-0110,Black pepper mill 50 g,12,49.20,GBP,0%,2025-01-01,2025-12-31,2
+CF-0113,Tomato passata 690 g,12,102.00,GBP,0%,2025-01-01,2025-12-31,1
+CF-0116,Pesto genovese 190 g,12,97.20,GBP,0%,2025-01-01,2025-06-30,2
+CF-0119,Artichoke hearts 280 g,6,34.80,GBP,0%,2025-01-01,2025-12-31,2
+CF-0122,Dried porcini 40 g,10,59.00,GBP,0%,2025-01-01,2025-12-31,2
+CF-0125,Arborio rice 1 kg,10,45.00,GBP,0%,2025-01-01,2025-12-31,2
+CF-0128,Tagliatelle egg pasta 500 g,12,125.40,GBP,0%,2025-01-01,2025-12-31,1
+CF-0131,Amaretti biscuits 200 g,8,23.20,GBP,20%,2025-01-01,2025-06-30,2
+CF-0134,Dark chocolate 70% 100 g,24,61.20,GBP,20%,2025-01-01,2025-12-31,5
+CF-0137,Gift hamper small,4,23.00,GBP,20%,2025-01-01,2025-12-31,2
+CF-0140,Wooden gift box,6,75.90,GBP,20%,2025-01-01,2025-12-31,2
+CF-0143,Linen tote bag,20,64.00,GBP,20%,2025-01-01,2025-12-31,2
+CF-0146,Honey acacia 350 g,6,47.40,GBP,0%,2025-01-01,2025-06-30,5

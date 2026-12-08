@@ -1,0 +1,13 @@
+invoice,line,hs,goods,origin,net_lb,packages,amount,incoterm
+AFF-25-0318,1,0901.21.00,"Roasted coffee beans, 1 kg bags",BR,19993.72,755,"USD 67,759.75",FOB
+AFF-25-0318,2,0901.21.00,"Roasted coffee beans, organic",CO,4614.28,104,"USD 15,874.69",FOB
+AFF-25-0318,3,0902.40.00,"Black tea, bulk",IN,17740.6,402,"USD 73,847.75",CIF
+AFF-25-0319,4,0806.20.10,"Sultanas, dried",TR,14995.84,340,"USD 58,767.62",CIF
+AFF-25-0319,5,0802.12.90,"Almonds, shelled",US,2907.9,65,"USD 7,253.51",FOB
+AFF-25-0319,6,0409.00.00,"Natural honey, 300 g jars",TR,18914.56,714,"USD 39,035.16",DAP
+AFF-25-0320,7,1509.20.00,"Extra virgin olive oil, 5 l tins",TR,20312.29,767,"USD 74,700.56",DAP
+AFF-25-0320,8,2008.11.10,"Peanut butter, 350 g jars",US,14848.13,269,"USD 36,407.80",FOB
+AFF-25-0320,9,0904.11.00,"Black pepper, whole",VN,19753.42,448,"USD 43,521.35",CIF
+AFF-25-0321,10,1006.30.98,"Basmati rice, 5 kg bags",IN,20312.29,460,"USD 25,593.93",CIF
+AFF-25-0321,11,2101.11.00,Instant coffee extract,VN,7767.99,140,"USD 22,266.54",FOB
+AFF-25-0321,12,1806.32.10,"Chocolate bars, filled",TR,9857.97,223,"USD 42,388.80",EXW

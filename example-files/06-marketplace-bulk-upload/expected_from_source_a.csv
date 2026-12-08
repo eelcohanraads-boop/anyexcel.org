@@ -1,0 +1,31 @@
+sku,ean,title,brand,category,price_eur,vat_rate,stock_qty,active,weight_g,image_url
+FH-1001,2000077410113,Fietshoek Front light Basic,Fietshoek,Lights,39.95,21,210,TRUE,80,https://img.fietshoek.example/fh-1001.jpg
+FH-1002,2000077410229,Korbin Front light Plus,Korbin,Lights,39.95,21,205,FALSE,185,https://img.fietshoek.example/fh-1002.jpg
+FH-1003,2000077410335,Korbin Front light Pro,Korbin,Lights,9.95,21,93,TRUE,520,https://img.fietshoek.example/fh-1003.jpg
+FH-1004,2000077410441,Korbin Rear light Basic,Korbin,Lights,29.50,21,176,TRUE,1190,https://img.fietshoek.example/fh-1004.jpg
+FH-1005,2000077410557,Korbin Rear light Plus,Korbin,Lights,14.95,21,165,TRUE,1235,https://img.fietshoek.example/fh-1005.jpg
+FH-1006,2000077410663,Korbin Rear light Pro,Korbin,Lights,12.50,21,89,TRUE,500,https://img.fietshoek.example/fh-1006.jpg
+FH-1007,2000077410779,Veloria Cable lock Basic,Veloria,Locks,9.95,21,35,TRUE,775,https://img.fietshoek.example/fh-1007.jpg
+FH-1008,2000077410885,Fietshoek Cable lock Plus,Fietshoek,Locks,29.50,21,82,TRUE,255,https://img.fietshoek.example/fh-1008.jpg
+FH-1009,2000077410991,Korbin Cable lock Pro,Korbin,Locks,9.95,21,113,TRUE,505,https://img.fietshoek.example/fh-1009.jpg
+FH-1010,2000077411103,Korbin Chain lock Basic,Korbin,Locks,54.95,21,114,TRUE,830,https://img.fietshoek.example/fh-1010.jpg
+FH-1011,2000077411219,Veloria Chain lock Plus,Veloria,Locks,29.50,21,125,TRUE,650,https://img.fietshoek.example/fh-1011.jpg
+FH-1012,2000077411325,Korbin Chain lock Pro,Korbin,Locks,14.95,21,144,TRUE,435,https://img.fietshoek.example/fh-1012.jpg
+FH-1013,2000077411431,Korbin Saddle bag Basic,Korbin,Bags,54.95,21,68,FALSE,585,https://img.fietshoek.example/fh-1013.jpg
+FH-1014,2000077411547,Korbin Saddle bag Plus,Korbin,Bags,12.50,21,137,TRUE,950,https://img.fietshoek.example/fh-1014.jpg
+FH-1015,2000077411653,Veloria Saddle bag Pro,Veloria,Bags,29.50,21,161,TRUE,585,https://img.fietshoek.example/fh-1015.jpg
+FH-1016,2000077411769,Fietshoek Pannier Basic,Fietshoek,Bags,54.95,21,98,TRUE,980,https://img.fietshoek.example/fh-1016.jpg
+FH-1017,2000077411875,Fietshoek Pannier Plus,Fietshoek,Bags,12.50,21,88,TRUE,450,https://img.fietshoek.example/fh-1017.jpg
+FH-1018,2000077411981,Veloria Pannier Pro,Veloria,Bags,54.95,21,196,TRUE,1385,https://img.fietshoek.example/fh-1018.jpg
+FH-1019,2000077412094,Fietshoek Bottle cage Basic,Fietshoek,Accessories,54.95,21,56,TRUE,1265,https://img.fietshoek.example/fh-1019.jpg
+FH-1020,2000077412209,Veloria Bottle cage Plus,Veloria,Accessories,54.95,21,191,TRUE,70,https://img.fietshoek.example/fh-1020.jpg
+FH-1021,2000077412315,Korbin Bottle cage Pro,Korbin,Accessories,29.50,21,54,TRUE,330,https://img.fietshoek.example/fh-1021.jpg
+FH-1022,2000077412421,Fietshoek Bell Basic,Fietshoek,Accessories,12.50,21,227,TRUE,95,https://img.fietshoek.example/fh-1022.jpg
+FH-1023,2000077412537,Korbin Bell Plus,Korbin,Accessories,19.95,21,208,FALSE,750,https://img.fietshoek.example/fh-1023.jpg
+FH-1024,2000077412643,Fietshoek Bell Pro,Fietshoek,Accessories,39.95,21,51,TRUE,45,https://img.fietshoek.example/fh-1024.jpg
+FH-1025,2000077412759,Veloria Mini pump Basic,Veloria,Tools,9.95,21,74,TRUE,810,https://img.fietshoek.example/fh-1025.jpg
+FH-1026,2000077412865,Fietshoek Mini pump Plus,Fietshoek,Tools,6.95,21,42,TRUE,1285,https://img.fietshoek.example/fh-1026.jpg
+FH-1027,2000077412971,Veloria Mini pump Pro,Veloria,Tools,6.95,21,168,TRUE,870,https://img.fietshoek.example/fh-1027.jpg
+FH-1028,2000077413084,Korbin Multitool Basic,Korbin,Tools,54.95,21,31,TRUE,900,https://img.fietshoek.example/fh-1028.jpg
+FH-1029,2000077413190,Veloria Multitool Plus,Veloria,Tools,6.95,21,30,TRUE,720,https://img.fietshoek.example/fh-1029.jpg
+FH-1030,2000077413305,Korbin Multitool Pro,Korbin,Tools,14.95,21,197,TRUE,995,https://img.fietshoek.example/fh-1030.jpg

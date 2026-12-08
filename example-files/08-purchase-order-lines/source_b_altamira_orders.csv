@@ -1,0 +1,22 @@
+po_number,line_no,order_date,delivery_date,sku,description,quantity,unit,unit_price,ship_to,comment
+4500012311,10,03/07/2025,03/28/2025,TB-5002,"Napkins white, set of 12",10,set,$16.20,Hotel Altamira Harbour,Deliver before 10:00
+4500012311,20,03/07/2025,03/21/2025,LN-2002,Hand towel white 50x100,20,ea,$3.40,Hotel Altamira Harbour,
+4500012311,30,03/07/2025,04/04/2025,LN-4001,Bathrobe waffle L,20,ea,$21.00,Hotel Altamira Harbour,
+4500012311,40,03/07/2025,03/21/2025,LN-3002,Pillowcase 50x75,40,ea,$3.95,Hotel Altamira Harbour,
+4500012311,50,03/07/2025,03/21/2025,AM-2001,"Slippers closed toe, box of 100",10,box,$55.00,Hotel Altamira Harbour,
+4500012311,60,03/07/2025,04/04/2025,TB-5001,Table linen set 8 covers,10,set,$48.00,Hotel Altamira Harbour,
+4500012315,10,04/16/2025,05/14/2025,LN-2002,Hand towel white 50x100,4,ea,$3.40,Hotel Altamira Old Town,Deliver before 10:00
+4500012315,20,04/16/2025,04/30/2025,AM-1002,"Shampoo 30 ml, box of 300",120,box,$74.50,Hotel Altamira Old Town,
+4500012315,30,04/16/2025,05/14/2025,LN-3105,Fitted sheet king,40,ea,$14.50,Hotel Altamira Old Town,
+4500012315,40,04/16/2025,05/14/2025,LN-4001,Bathrobe waffle L,40,ea,$21.00,Hotel Altamira Old Town,
+4500012315,50,04/16/2025,04/30/2025,LN-3001,Duvet cover double,20,ea,$18.90,Hotel Altamira Old Town,
+4500012315,60,04/16/2025,04/30/2025,AM-2001,"Slippers closed toe, box of 100",120,box,$55.00,Hotel Altamira Old Town,
+4500012315,70,04/16/2025,04/30/2025,TB-5001,Table linen set 8 covers,4,set,$48.00,Hotel Altamira Old Town,
+4500012319,10,05/18/2025,06/08/2025,AM-2001,"Slippers closed toe, box of 100",4,box,$55.00,Hotel Altamira Harbour,Deliver before 10:00
+4500012319,20,05/18/2025,06/01/2025,LN-2002,Hand towel white 50x100,12,ea,$3.40,Hotel Altamira Harbour,
+4500012319,30,05/18/2025,06/15/2025,LN-4001,Bathrobe waffle L,40,ea,$21.00,Hotel Altamira Harbour,
+4500012319,40,05/18/2025,06/01/2025,LN-2010,Bath mat 50x80,12,ea,$4.15,Hotel Altamira Harbour,
+4500012319,50,05/18/2025,06/15/2025,LN-3105,Fitted sheet king,20,ea,$14.50,Hotel Altamira Harbour,
+4500012319,60,05/18/2025,06/08/2025,TB-5001,Table linen set 8 covers,120,set,$48.00,Hotel Altamira Harbour,
+4500012319,70,05/18/2025,06/01/2025,AM-1001,"Guest soap 20 g, box of 500",20,box,$62.00,Hotel Altamira Harbour,
+4500012319,80,05/18/2025,06/01/2025,LN-3001,Duvet cover double,12,ea,$18.90,Hotel Altamira Harbour,

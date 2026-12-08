@@ -1,0 +1,16 @@
+ref,street,number,postcode,city,type,living_sqft,plot_sqft,bedrooms,year_built,energy_label,price,available_from,garden,status
+HR-20411,Kerkstraat,56a,7527 GV,AMERSFOORT,Terraced house,1873,3122,5,1928,D,"EUR 224,000",2025-11-15,TRUE,Available
+HR-20414,Parkweg,87,4768 EN,LEIDEN,Terraced house,2153,6566,6,1919,C,"EUR 784,000",2025-07-15,FALSE,Available
+HR-20417,Lindenlaan,29,3394 MS,UTRECHT,Semi-detached house,1991,6243,5,1982,G,"EUR 194,000",2025-10-01,TRUE,Under offer
+HR-20420,Parkweg,145,3482 HG,LEIDEN,Apartment,657,,1,1996,D,"EUR 314,000",2025-09-01,FALSE,Available
+HR-20423,Industrieweg,49a,3995 AN,ZWOLLE,Detached house,2056,6620,5,1916,C,"EUR 679,000",2025-11-15,TRUE,Available
+HR-20426,Havenkade,168,7363 TA,ARNHEM,Semi-detached house,2164,6135,6,1968,G,"EUR 769,000",2025-07-15,TRUE,Under offer
+HR-20429,Parkweg,31,1781 CV,DEVENTER,Detached house,1981,4413,5,1944,B,"EUR 609,000",2025-08-01,TRUE,Available
+HR-20432,Havenkade,59,2135 CK,AMERSFOORT,Detached house,2013,3391,5,2003,A,"EUR 414,000",2025-07-15,TRUE,Available
+HR-20435,Industrieweg,95,4922 LD,DEVENTER,Apartment,969,,2,1976,G,"EUR 449,000",2025-09-15,FALSE,Available
+HR-20438,Industrieweg,14b,9687 GH,ARNHEM,Detached house,1399,3767,4,1931,C,"EUR 559,000",2025-06-15,TRUE,Available
+HR-20441,Dorpsstraat,114a,3711 PS,DEVENTER,Terraced house,1281,3714,3,1952,F,"EUR 344,000",2025-08-15,TRUE,Under offer
+HR-20444,Molenweg,169,7610 AK,UTRECHT,Terraced house,1023,2906,2,1922,F,"EUR 559,000",2025-06-15,FALSE,Available
+HR-20447,Parkweg,176a,1714 AZ,AMERSFOORT,Semi-detached house,2174,3875,6,1983,D,"EUR 294,000",2025-11-01,TRUE,Available
+HR-20450,Lindenlaan,65,4014 KC,ZWOLLE,Detached house,1184,5328,3,1910,D,"EUR 644,000",2025-11-15,TRUE,Available
+HR-20453,Kerkstraat,46,3628 XS,AMERSFOORT,Apartment,657,,1,1965,D,"EUR 254,000",2025-10-01,FALSE,Available

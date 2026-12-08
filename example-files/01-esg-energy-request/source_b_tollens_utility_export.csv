@@ -1,0 +1,25 @@
+site,country_code,year,month,carrier,kwh,renewable_pct,area_sqft,quality
+Bakkerij Zwolle,NLD,2025,1,electricity,49900,85%,19913,M
+Bakkerij Zwolle,NLD,2025,1,natural gas,138417,0%,19913,M
+Bakkerij Zwolle,NLD,2025,2,electricity,49040,85%,19913,M
+Bakkerij Zwolle,NLD,2025,2,natural gas,145083,0%,19913,M
+Bakkerij Zwolle,NLD,2025,3,electricity,47560,85%,19913,M
+Bakkerij Zwolle,NLD,2025,3,natural gas,69194,0%,19913,M
+Bakkerij Zwolle,NLD,2025,4,electricity,48310,85%,19913,M
+Bakkerij Zwolle,NLD,2025,4,natural gas,51444,0%,19913,M
+Bakkerij Zwolle,NLD,2025,5,electricity,42540,85%,19913,M
+Bakkerij Zwolle,NLD,2025,5,natural gas,88944,0%,19913,M
+Bakkerij Zwolle,NLD,2025,6,electricity,47940,85%,19913,M
+Bakkerij Zwolle,NLD,2025,6,natural gas,76917,0%,19913,M
+Bakkerij Gent,BEL,2025,1,electricity,42340,40%,13347,M
+Bakkerij Gent,BEL,2025,1,natural gas,93528,0%,13347,M
+Bakkerij Gent,BEL,2025,2,electricity,46960,40%,13347,M
+Bakkerij Gent,BEL,2025,2,natural gas,71111,0%,13347,M
+Bakkerij Gent,BEL,2025,3,electricity,41950,40%,13347,M
+Bakkerij Gent,BEL,2025,3,natural gas,78972,0%,13347,M
+Bakkerij Gent,BEL,2025,4,electricity,47110,40%,13347,M
+Bakkerij Gent,BEL,2025,4,natural gas,81056,0%,13347,M
+Bakkerij Gent,BEL,2025,5,electricity,45500,40%,13347,M
+Bakkerij Gent,BEL,2025,5,natural gas,50222,0%,13347,M
+Bakkerij Gent,BEL,2025,6,electricity,44670,40%,13347,M
+Bakkerij Gent,BEL,2025,6,natural gas,52750,0%,13347,E

@@ -1,0 +1,21 @@
+﻿first_name;last_name;dob;gender;zip;city;course;level;start;guardian;guardian_email;photo_consent
+Hanna;Groen;2016-11-24;w;99376;Erfurt;piano;Intermediate;06.10.2025;Olga Groen;olga.groen@post.example;0
+Timo;Maes;2010-07-26;w;06288;Halle;voice;Advanced;01.09.2025;Nora Maes;nora.maes@post.example;0
+Oskar;Thijssen;2014-07-14;w;28041;Bremen;guitar;Intermediate;01.09.2025;Lena Thijssen;lena.thijssen@mail.example;1
+Bram;Aalbers;2012-01-22;w;06375;Halle;voice;Intermediate;01.09.2025;Emil Aalbers;emil.aalbers@post.example;1
+Wendy;Thijssen;2014-11-28;w;01456;Dresden;guitar;Intermediate;06.10.2025;Greta Thijssen;greta.thijssen@familie.example;0
+Pieter;Maes;2011-12-13;m;04210;Leipzig;guitar;Intermediate;01.09.2025;Karin Maes;karin.maes@familie.example;1
+Victor;Brandt;2011-01-16;w;28688;Bremen;drums;Beginner;01.09.2025;Sophie Brandt;sophie.brandt@familie.example;1
+Hanna;Claes;2015-06-28;d;01695;Dresden;piano;Intermediate;01.09.2025;Lotte Claes;lotte.claes@familie.example;1
+Lena;Claes;2009-12-17;m;04579;Leipzig;piano;Beginner;06.10.2025;Bram Claes;bram.claes@mail.example;0
+Lukas;Richter;2013-01-11;w;34459;Kassel;drums;Advanced;01.09.2025;Timo Richter;timo.richter@mail.example;1
+Daan;Oosterhuis;2014-07-09;m;06891;Halle;guitar;Beginner;01.09.2025;Mila Oosterhuis;mila.oosterhuis@post.example;1
+Yara;Maes;2012-06-11;w;34677;Kassel;drums;Intermediate;01.09.2025;Lena Maes;lena.maes@mail.example;1
+Anna;Smits;2012-03-12;m;01830;Dresden;piano;Beginner;06.10.2025;Rosa Smits;rosa.smits@familie.example;1
+Lotte;Ulrich;2012-07-24;w;01917;Dresden;voice;Advanced;01.09.2025;Greta Ulrich;greta.ulrich@mail.example;1
+Jan;Wagner;2015-10-08;m;06010;Halle;guitar;Beginner;01.09.2025;Pieter Wagner;pieter.wagner@familie.example;1
+Karin;Richter;2013-03-04;m;28094;Bremen;piano;Advanced;01.09.2025;Victor Richter;victor.richter@mail.example;1
+Nora;Fischer;2009-05-27;w;28305;Bremen;drums;Beginner;06.10.2025;Karin Fischer;karin.fischer@familie.example;1
+Jan;Jansen;2017-11-02;w;99864;Erfurt;drums;Beginner;01.09.2025;Emil Jansen;emil.jansen@mail.example;1
+Sophie;Thijssen;2014-05-01;w;28883;Bremen;drums;Intermediate;01.09.2025;Lars Thijssen;lars.thijssen@familie.example;1
+Tessa;Ulrich;2013-05-09;m;04119;Leipzig;guitar;Beginner;01.09.2025;Sven Ulrich;sven.ulrich@familie.example;0
