@@ -47,7 +47,7 @@ Total: 24 case folders, 126 files in them, plus this README.
 | 13 | Customer list into a CRM import | Relato CRM (invented) | csv | 500 | A xlsx, B csv (;) | CSV target, 500 rows, name split, address split, phone to international, country codes, lower-case rules |
 | 14 | Event attendee list | Harbourline Conference Centre | xlsx | 30 | A xlsx, B csv (,) | date+time in one cell vs two, AM/PM, mm/dd/yyyy, name split, phone, TRUE/FALSE and Y/N to Yes/No, upper case |
 | 15 | Shipping manifest / packing list | Tidewater Freight Forwarding | xlsx | 14 | A xlsx, B csv (;) | two-row merged header, formula columns, pieces to cartons, lb to kg, inch/mm to cm, °F to °C |
-| 16 | Customs declaration lines | Portside Customs Brokers | xlsx | 12 | A xlsx, B csv (,) | currency conversion with given rate, leading zeros in codes, country name to alpha-3, Incoterm from text, required column missing |
+| 16 | Customs declaration lines | Portside Customs Brokers | xlsx | 12 | A xlsx, B csv (,) | currency conversion at the ECB rate of the invoice date, leading zeros in codes, country name to alpha-3, Incoterm from text, required column missing |
 | 17 | Stock count | Tamsin Garden Centres (head office) | xlsx | 35 | A xlsx, B csv (;) | source with 3 sheets, boxes + loose to pieces, serial date, year+week, EAN and store code as numbers |
 | 18 | Monthly sales report to a franchisor | Copperpot Kitchens Franchising | xlsx | 18 (A: 6) | A xlsx, B csv (,), C xlsx | stacking 3 months, month name + year, GBP, amounts as text, three % notations, dropped column (C) |
 | 19 | Lab test results | Aquila Beverages quality portal | xlsx | 25 | A xlsx, B csv (,) | date+time split, hh:mm:ss, durations over 24 h, unit per row, °F to °C, German headers and list values |
@@ -86,7 +86,7 @@ x = the case covers this format or feature, in the target, in a source, or in th
 | Amounts as text with a symbol |   |   |   |   | x | x | x | x |   |   |   |   |   |   |   | x |   | x |   |   | x |   |   |   |
 | European text numbers such as 1.234,56 |   |   |   |   |   |   |   |   | x |   |   |   |   |   |   |   |   |   |   |   |   |   | x |   |
 | Separate currency-code column |   |   |   |   |   |   | x |   | x | x |   |   |   |   |   | x |   |   |   |   |   |   |   |   |
-| Currency conversion at a given example rate |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | x |   |   |   |   |   |   |   |   |
+| Currency conversion at a dated official rate |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | x |   |   |   |   |   |   |   |   |
 | Percentages: 0.85 in a % cell vs 85 vs "85%" text | x | x |   |   |   | x | x |   | x |   |   | x |   |   |   |   |   | x |   |   |   |   | x |   |
 | Mass: kg / t / lb / g |   | x | x |   | x | x |   |   |   |   |   |   |   |   | x | x |   |   |   |   |   |   |   |   |
 | Volume: l / m3 / gallon |   | x |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | x |   |   |   | x |

@@ -1414,14 +1414,18 @@ def case_16():
              ('15092000', 'Extra virgin olive oil, 5 l tins', 'TR', 'DAP Venlo'), ('20081110', 'Peanut butter, 350 g jars', 'US', 'FOB Savannah'),
              ('09041100', 'Black pepper, whole', 'VN', 'CIF Rotterdam'), ('10063098', 'Basmati rice, 5 kg bags', 'IN', 'CIF Rotterdam'),
              ('21011100', 'Instant coffee extract', 'VN', 'FOB Haiphong'), ('18063210', 'Chocolate bars, filled', 'TR', 'EXW Izmir')]
-    rate = 0.92
+    # One invoice date per invoice, and the euro reference rate of the European Central Bank that applies to it
+    # (US dollars for one euro). 31 May 2025 is a Saturday without a rate: the rate of Friday 30 May applies.
+    invoice_dates = [D(2025, 5, 27), D(2025, 5, 30), D(2025, 5, 31), D(2025, 6, 2)]
+    ecb_usd = {D(2025, 5, 27): 1.1356, D(2025, 5, 30): 1.1339, D(2025, 5, 31): 1.1339, D(2025, 6, 2): 1.1419}
     rows = []
     for i, (code, desc, cc, terms) in enumerate(goods):
         kg = rng.randrange(12000, 950000, 50) / 100.0
         usd = round(kg * rng.uniform(2.2, 9.5), 2)
+        idate = invoice_dates[i // 3]
         rows.append(dict(line=i + 1, inv='AFF-25-%04d' % (318 + i // 3), code=code, desc=desc, origin=CTRY[cc][0], kg=kg,
-                         pkgs=max(2, int(kg / rng.choice([12, 20, 25]))), value=usd, cur='USD', stat=round(usd * rate, 2), inco=terms[:3],
-                         _cc=cc, _terms=terms, _pos=i % 3 + 1))
+                         pkgs=max(2, int(kg / rng.choice([12, 20, 25]))), value=usd, cur='USD', stat=round(usd / ecb_usd[idate], 2), inco=terms[:3],
+                         _cc=cc, _terms=terms, _pos=i % 3 + 1, _idate=idate))
     t = Target(
         [TC('line', 'Line no.', '0', 7), TC('inv', 'Invoice number', '@', 14), TC('code', 'Commodity code', '@', 12),
          TC('desc', 'Goods description', width=32), TC('origin', 'Country of origin (ISO 3-letter)', width=12),
@@ -1432,37 +1436,43 @@ def case_16():
         sheet='Declaration lines', color='F4B084', lists={'Incoterm': ['EXW', 'FOB', 'CIF', 'DAP']},
         instructions=['Instructions', 'Invented broker template; it does not follow any official customs form.',
                       'Commodity code: 8 digits as text, with leading zeros. Country of origin: ISO 3166 alpha-3.',
-                      'Statistical value in EUR: invoice value converted at the rate agreed for the declaration.',
+                      'Statistical value in EUR: invoice value converted at the euro reference rate of the European Central Bank',
+                      'of the invoice date. When that day has no rate (weekend, holiday), the rate of the last working day before it.',
                       'Preference code is required for every line.'])
     a = X('source_a_aldermoor_commercial_invoices.xlsx', [
-        ('Invoice', lambda r: r['inv']), ('Pos', lambda r: r['_pos']), ('HS code', lambda r: int(r['code'])),
+        ('Invoice', lambda r: r['inv']), ('Invoice date', lambda r: r['_idate'], 'dd-mm-yyyy'), ('Pos', lambda r: r['_pos']),
+        ('HS code', lambda r: int(r['code'])),
         ('Description', lambda r: r['desc']), ('Origin', lambda r: CTRY[r['_cc']][1]), ('Net weight (kg)', lambda r: r['kg'], '#,##0.00'),
         ('Pkgs', lambda r: r['pkgs']), ('Amount (USD)', lambda r: r['value'], '$#,##0.00'), ('Terms', lambda r: r['_terms']),
         ('Supplier ref', lambda r: 'S-%d' % (7000 + r['line'] * 13))], sheet='Invoice lines')
     b = X('source_b_aldermoor_shipment_lines.csv', [
-        ('invoice', lambda r: r['inv']), ('line', lambda r: r['line']), ('hs', lambda r: '%s.%s.%s' % (r['code'][:4], r['code'][4:6], r['code'][6:])),
+        ('invoice', lambda r: r['inv']), ('invoice_date', lambda r: r['_idate'].isoformat()), ('line', lambda r: r['line']), ('hs', lambda r: '%s.%s.%s' % (r['code'][:4], r['code'][4:6], r['code'][6:])),
         ('goods', lambda r: r['desc']), ('origin', lambda r: r['_cc']), ('net_lb', lambda r: round(r['kg'] / 0.45359237, 2)),
         ('packages', lambda r: r['pkgs']), ('amount', lambda r: 'USD ' + us(r['value'])), ('incoterm', lambda r: r['inco'])])
     return dict(
         no=16, slug='customs-declaration-lines', title='Customs declaration lines', receiver='Portside Customs Brokers',
         sender='Aldermoor Fine Foods', target_name='target_portside_declaration_lines.xlsx', target=t, rows=rows, sources=[a, b],
         scenario='Importer Aldermoor Fine Foods gives its broker Portside Customs Brokers the lines for an import '
-                 'declaration. Invoices are in USD; the template also wants a statistical value in EUR.',
+                 'declaration. Invoices are in USD; the template also wants a statistical value in EUR, converted at the '
+                 'official rate of the invoice date.',
         src_desc=['A (xlsx, invoice lines): HS code stored as a number (leading zero lost), origin as country name, '
-                  'amount in a $ formatted cell, delivery terms as "FOB Santos".',
-                  'B (csv, comma): HS code with dots (0901.21.00), alpha-2 origin, weight in lb, amount as "USD 1,234.50" text.'],
+                  'amount in a $ formatted cell, invoice date as a date cell, delivery terms as "FOB Santos".',
+                  'B (csv, comma): HS code with dots (0901.21.00), alpha-2 origin, weight in lb, amount as "USD 1,234.50" text, ISO invoice date.'],
         mapping=[('Line no.', '(row order)', 'number the lines 1 to 12 in file order; Pos restarts per invoice'),
                  ('Invoice number', 'Invoice', 'copy'), ('Commodity code', 'HS code', 'pad to 8 digits, text (9012100 to 09012100)'),
                  ('Goods description', 'Description', 'copy'), ('Country of origin (ISO 3-letter)', 'Origin', 'country name to alpha-3 (Brazil = BRA)'),
                  ('Net mass (kg), Number of packages', 'Net weight (kg), Pkgs', 'copy'), ('Invoice value', 'Amount (USD)', 'copy'),
-                 ('Invoice currency', 'Amount (USD) header', 'USD'), ('Statistical value (EUR)', 'Amount (USD)', 'x 0.92, 2 decimals'),
+                 ('Invoice currency', 'Amount (USD) header', 'USD'), ('Statistical value (EUR)', 'Amount (USD), Invoice date', 'divide by the ECB reference rate of the invoice date, 2 decimals'),
                  ('Incoterm', 'Terms', 'first three letters ("FOB Santos" to FOB)'), ('Preference code', '(not in source)', 'leave empty')],
         traps=['Commodity codes for food start with 0; as numbers they have 7 digits.',
                'The currency is only in the column header of source A.',
-               'Statistical value needs a conversion; Invoice value stays in USD.'],
-        notes=['Example rate, not a real one: 1 USD = 0.92 EUR, dated 2 June 2025. Required column not in any source: Preference code (left empty).'],
+               'Statistical value needs a conversion; Invoice value stays in USD.',
+               'The rate differs per invoice date; one invoice is dated on a Saturday, and the date is not a target column.'],
+        notes=['Rates used, the euro foreign exchange reference rates of the European Central Bank (US dollars for one euro): '
+               '27 May 2025 1.1356, 30 May 2025 1.1339, 2 June 2025 1.1419. The invoice of Saturday 31 May 2025 takes the rate of 30 May. '
+               'Required column not in any source: Preference code (left empty).'],
         feat='c_usd c_eur c_conv c_code c_text x_zero k_country u_mass k_cat missing extra',
-        diff='currency conversion with given rate, leading zeros in codes, country name to alpha-3, Incoterm from text, required column missing')
+        diff='currency conversion at the ECB rate of the invoice date, leading zeros in codes, country name to alpha-3, Incoterm from text, required column missing')
 
 
 # ---------------------------------------------------------------- cases 17-24
@@ -1955,7 +1965,7 @@ FEATURES = [
     ('t_dt', 'Date + time in one cell vs two', 2), ('t_tz', 'Time zone (UTC vs local, with a TZ column)', 1),
     ('c_eur', 'EUR currency format', 2), ('c_usd', 'USD currency format', 2), ('c_gbp', 'GBP currency format', 2),
     ('c_text', 'Amounts as text with a symbol', 2), ('c_eutext', 'European text numbers such as 1.234,56', 2),
-    ('c_code', 'Separate currency-code column', 2), ('c_conv', 'Currency conversion at a given example rate', 1),
+    ('c_code', 'Separate currency-code column', 2), ('c_conv', 'Currency conversion at a dated official rate', 1),
     ('p_pct', 'Percentages: 0.85 in a % cell vs 85 vs "85%" text', 2),
     ('u_mass', 'Mass: kg / t / lb / g', 2), ('u_vol', 'Volume: l / m3 / gallon', 2), ('u_energy', 'Energy: kWh / MWh / GJ', 2),
     ('u_len', 'Length: cm / mm / inch', 2), ('u_area', 'Area: m2 (and sq ft)', 2), ('u_temp', 'Temperature: °C / °F', 2),
