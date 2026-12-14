@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 # Generator for the anyexcel.org example file set (example-files/).
 #
-# How to run (Python 3.9+, needs openpyxl; nothing else outside the stdlib):
+# How to run (Python 3.9+, needs openpyxl, and Pillow for the logo in case 25):
 #
 #   python3 -m venv .venv
-#   .venv/bin/pip install openpyxl
+#   .venv/bin/pip install openpyxl Pillow
 #   .venv/bin/python tools/make_example_files.py           # delete and regenerate example-files/
 #   .venv/bin/python tools/make_example_files.py --check   # reopen every generated file and verify it
 #
@@ -166,11 +166,12 @@ class TC(object):
 
 class Target(object):
     def __init__(self, cols, sheet='Data', header_row=1, title=(), lists=None, instructions=None, hidden=None,
-                 color='DDEBF7', fmt_rows=100, kind='xlsx', delim=',', instr_first=False):
+                 color='DDEBF7', fmt_rows=100, kind='xlsx', delim=',', instr_first=False, logo=None, textbox=None):
         self.cols, self.sheet, self.header_row, self.title = cols, sheet, header_row, list(title)
         self.lists, self.instructions, self.hidden = lists or {}, instructions, hidden
         self.color, self.fmt_rows, self.kind, self.delim = color, fmt_rows, kind, delim
         self.instr_first = instr_first
+        self.logo, self.textbox = logo, textbox      # logo: (text, cell); textbox: (text, from cell, to cell)
 
     def features(self):
         f = set()
@@ -188,6 +189,8 @@ class Target(object):
             f.add('tworow')
         if any(c.formula for c in self.cols):
             f.add('formula')
+        if self.logo or self.textbox:
+            f.add('pic')
         return f
 
 
@@ -211,6 +214,46 @@ def save_wb(wb, path):
             info = zipfile.ZipInfo(name, date_time=(2025, 1, 1, 0, 0, 0))
             info.compress_type = zipfile.ZIP_DEFLATED
             info.external_attr = 0o644 << 16
+            z.writestr(info, data)
+
+
+def logo_png(text):
+    """A small company logo as PNG bytes, drawn the same way on every run."""
+    import io
+    from PIL import Image as PILImage, ImageDraw, ImageFont
+    img = PILImage.new('RGB', (260, 64), 'white')
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle([0, 0, 259, 63], radius=12, fill=(16, 62, 40))
+    d.ellipse([14, 14, 50, 50], fill=(120, 200, 150))
+    d.text((62, 17), text, fill='white', font=ImageFont.load_default(size=26))
+    buf = io.BytesIO()
+    img.save(buf, 'PNG')
+    buf.seek(0)
+    return buf
+
+
+def textbox_xml(text, start, end):
+    """A plain Excel text box anchored from cell `start` to cell `end` (0-based col, row)."""
+    (c1, r1), (c2, r2) = start, end
+    return ('<twoCellAnchor><from><col>%d</col><colOff>0</colOff><row>%d</row><rowOff>0</rowOff></from>'
+            '<to><col>%d</col><colOff>0</colOff><row>%d</row><rowOff>0</rowOff></to>'
+            '<sp macro="" textlink=""><nvSpPr><cNvPr id="3" name="TextBox 2"/><cNvSpPr txBox="1"/></nvSpPr>'
+            '<spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="2400000" cy="380000"/></a:xfrm>'
+            '<a:prstGeom prst="rect"><a:avLst/></a:prstGeom><a:solidFill><a:srgbClr val="FFF2CC"/></a:solidFill>'
+            '<a:ln w="9525"><a:solidFill><a:srgbClr val="B7791F"/></a:solidFill></a:ln></spPr>'
+            '<txBody><a:bodyPr wrap="square" rtlCol="0" anchor="ctr"/><a:lstStyle/><a:p><a:r>'
+            '<a:rPr lang="en-GB" sz="1100" b="1"/><a:t>%s</a:t></a:r></a:p></txBody></sp><clientData/>'
+            '</twoCellAnchor>' % (c1, r1, c2, r2, text))
+
+
+def add_textbox(path, xml):
+    """Add a text box to the drawing of the first sheet (openpyxl cannot write one)."""
+    with zipfile.ZipFile(path) as z:
+        items = [(i, z.read(i.filename)) for i in z.infolist()]
+    with zipfile.ZipFile(path, 'w', zipfile.ZIP_DEFLATED) as z:
+        for info, data in items:
+            if info.filename == 'xl/drawings/drawing1.xml':
+                data = data.replace(b'</wsDr>', xml.encode('utf-8') + b'</wsDr>')
             z.writestr(info, data)
 
 
@@ -290,7 +333,14 @@ def write_target(path, t, rows):
         for row in t.hidden['rows']:
             wh.append(row)
         wh.sheet_state = 'hidden'
+    if t.logo:
+        from openpyxl.drawing.image import Image as XLImage
+        pic = XLImage(logo_png(t.logo[0]))
+        pic.width, pic.height = 195, 48
+        ws.add_image(pic, t.logo[1])
     save_wb(wb, path)
+    if t.textbox:
+        add_textbox(path, textbox_xml(*t.textbox))
 
 
 # ---------------------------------------------------------------- source files
@@ -1949,8 +1999,31 @@ def case_24():
         diff='time zone per row (UTC, CET, CEST), date+time merge, unit per row (kWh, GJ, l, m3), ISO timestamps (B)')
 
 
+def case_25():
+    c = case_01()
+    t = c['target']
+    t.logo = ('Brightwater', 'F1')
+    t.textbox = ('Deadline: return this file by 31 January 2026', (5, 3), (8, 5))
+    c.update(
+        no=25, slug='template-with-logo-and-text-box', title='Template with a logo and a text box',
+        target_name='target_brightwater_energy_request_with_logo.xlsx',
+        scenario='The same energy data request as case 01, but Brightwater\'s template carries the company logo at the '
+                 'top right and a yellow text box with the return deadline. The data, sources and mapping are those of '
+                 'case 01; this case tests what happens to pictures and drawings in the template.',
+        traps=case_01()['traps'][:2] + [
+            'The filled file must still show the logo. openpyxl keeps pictures only when Pillow is installed.',
+            'openpyxl always drops text boxes and shapes. anyexcel keeps the logo, loses the text box, and warns '
+            'about that as soon as the template is added.'],
+        notes=['The expected file keeps both the logo and the text box, as a filled template ideally would. Scoring '
+               'compares cell values only, so a result without the text box still scores as correct.'],
+        diff='logo picture and text box in the template, otherwise as case 01')
+    c['feat'] += ' pic'
+    return c
+
+
 CASES = [case_01, case_02, case_03, case_04, case_05, case_06, case_07, case_08, case_09, case_10, case_11, case_12,
-         case_13, case_14, case_15, case_16, case_17, case_18, case_19, case_20, case_21, case_22, case_23, case_24]
+         case_13, case_14, case_15, case_16, case_17, case_18, case_19, case_20, case_21, case_22, case_23, case_24,
+         case_25]
 
 # ---------------------------------------------------------------- README and case.md
 
@@ -1983,7 +2056,8 @@ FEATURES = [
     ('stack', 'Stacking: sources combined into one target', 3), ('calc', 'Calculated target column', 3),
     ('csv_target', 'CSV target', 3), ('n500', 'About 500 rows', 2), ('n3000', 'About 3,000 rows', 1),
     ('l_nl', 'Dutch source headers', 2), ('l_de', 'German source headers', 2),
-    ('csv_semi', 'CSV source with ; and decimal comma', 2), ('csv_comma', 'CSV source with ,', 2)]
+    ('csv_semi', 'CSV source with ; and decimal comma', 2), ('csv_comma', 'CSV source with ,', 2),
+    ('pic', 'Picture (logo) and text box in the template', 1)]
 
 
 def case_features(c):
@@ -2025,8 +2099,8 @@ def source_summary(c):
 def readme(cases):
     n_files = sum(len(os.listdir(os.path.join(OUT, folder_name(c)))) for c in cases)
     out = ['# Example files for anyexcel.org', '',
-           'This folder holds 24 test cases. Each case has an empty target template, two or three source files with '
-           'the same kind of data in other layouts, the expected result, and a short description.',
+           'This folder holds %d test cases. Each case has an empty target template, two or three source files with '
+           'the same kind of data in other layouts, the expected result, and a short description.' % len(cases),
            'Real-life files are not available yet; this set stands in for them.',
            'Everything is fictional: companies, people, addresses, phone numbers, emails, IBANs, VAT numbers and IDs. '
            'No template imitates the form of a real company, marketplace or authority.', '',
@@ -2109,7 +2183,7 @@ def matrix_from_readme():
     start = lines.index('## Coverage matrix')
     for line in lines[start:]:
         cells = [x.strip() for x in line.strip().strip('|').split('|')]
-        if len(cells) == 25 and cells[0] not in ('Format or feature', '---'):
+        if len(cells) == len(CASES) + 1 and cells[0] not in ('Format or feature', '---'):
             m[cells[0]] = set(i + 1 for i, x in enumerate(cells[1:]) if x == 'x')
     return m
 
@@ -2165,7 +2239,7 @@ def read_csv(path, delim=','):
 def check():
     cases = [f() for f in CASES]
     folders = sorted(d for d in os.listdir(OUT) if os.path.isdir(os.path.join(OUT, d)))
-    assert len(folders) == 24 and len(cases) == 24, 'need 24 case folders, found %d' % len(folders)
+    assert len(folders) == len(CASES) == len(cases), 'need %d case folders, found %d' % (len(CASES), len(folders))
     assert folders == [folder_name(c) for c in cases], 'folder names'
     assert sorted(os.listdir(OUT)) == sorted(folders + ['README.md']), 'unexpected entries in example-files/'
     matrix = matrix_from_readme()
@@ -2209,6 +2283,10 @@ def check():
                      'tworow': bool(ws.merged_cells.ranges) and t.header_row == 2,
                      'formula': any(str(x.value).startswith('=') for x in ws[t.header_row + 1]),
                      'csv_target': False}
+            with zipfile.ZipFile(tp) as z:
+                names = z.namelist()
+                drawn = b''.join(z.read(n) for n in names if n.startswith('xl/drawings/drawing'))
+            found['pic'] = any(n.startswith('xl/media/') for n in names) and b'txBox="1"' in drawn
             assert ws.freeze_panes == 'B%d' % (t.header_row + 1), 'freeze panes'
             assert all(ws.column_dimensions[L(j)].width for j in range(1, len(t.cols) + 1)), 'column widths'
             if found['dv']:
@@ -2217,7 +2295,7 @@ def check():
                     rng_ = d.formula1.split('!')[1].replace('$', '')
                     assert all(cell.value is not None for row in wl[rng_] for cell in row), 'empty list range'
         else:
-            found = dict((k, False) for k in ('dv', 'hidden', 'instr', 'title', 'tworow', 'formula'))
+            found = dict((k, False) for k in ('dv', 'hidden', 'instr', 'title', 'tworow', 'formula', 'pic'))
             found['csv_target'] = True
         for k, v in found.items():
             assert v == (no in matrix[label[k]]), 'case %02d: feature "%s" is %s but README says otherwise' % (no, label[k], v)
@@ -2255,7 +2333,7 @@ def check():
     sizes = sorted(len(c['rows']) for c in cases)
     assert sizes[-1] == 3000 and sizes[-2] == sizes[-3] == 500 and sizes[-4] <= 60 and sizes[0] >= 8, sizes
     assert csv_sources >= 8
-    print('24 case folders, %d files in total (including example-files/README.md)' % total_files)
+    print('%d case folders, %d files in total (including example-files/README.md)' % (len(cases), total_files))
     print('%d CSV sources, %d xlsx sources' % (csv_sources, sum(len(c['sources']) for c in cases) - csv_sources))
     print('case.md non-blank lines: min %d, max %d' % (min(md_lines), max(md_lines)))
     print('coverage matrix: %d rows, every row meets its minimum number of cases' % len(matrix))
